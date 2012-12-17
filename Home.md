@@ -3,6 +3,9 @@ The major conclusions of last week's discussions are summarized on the [[Require
 
 ### OpenML extensions
 [[WEKA extension]]
+
 [[KNIME extension]]
+
 [[RapidMiner extension]]
+
 [[R extension]]
