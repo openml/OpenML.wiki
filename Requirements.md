@@ -65,12 +65,12 @@ Two-stage upload:
 * **submitScores(Scores,RunDescription)**: Client uploads locally computed scores (e.g., for new evaluation measures not yet supported by system). Server acknowledges receipt. Marked as future work.
 
 ### Operations on web-site
-* Register new dataset: User fills in form with meta-data and uploads file. Website stores it and returns id/url.
-* Search workflows: User types search query with textual keywords (searches text dumps and/or tags). Based on fuzzy matching, Apache Lucene? Similar to Rseek?
-* Compare workflows: Simple comparison feature that compares implementations on different datasets.
-* Find tasks: User defines constraints (e.g. dataset, evaluation measures,...), Website returns ID's of matching tasks. This may involve generating tasks on the fly (e.g. if no task for that dataset is defined).
-* Vote workflow: User upvotes/downvotes workflow.
-* Deprecate workflow: Author of workflow deprecates/deletes his/her workflows (e.g. because of critical bugs).
+* **Register new dataset**: User fills in form with meta-data and uploads file. Website stores it and returns id/url.
+* **Search workflows**: User types search query with textual keywords (searches text dumps and/or tags). Based on fuzzy matching, Apache Lucene? Similar to Rseek?
+* **Compare workflows**: Simple comparison feature that compares implementations on different datasets.
+* **Find tasks**: User defines constraints (e.g. dataset, evaluation measures,...), Website returns ID's of matching tasks. This may involve generating tasks on the fly (e.g. if no task for that dataset is defined).
+* **Vote workflow**: User upvotes/downvotes workflow.
+* **Deprecate workflow**: Author of workflow deprecates/deletes his/her workflows (e.g. because of critical bugs).
 
 ### Initial set of evaluation measures
 **Regression**
