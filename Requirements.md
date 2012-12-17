@@ -8,17 +8,19 @@ In effect, OpenML turns experimentation into a data mining challenge. However, w
 The semi-structured way of sharing workflows only allows comparison on the workflow/algorithm implementation level, not on parameter level or general algorithm level, since it is currently too hard to map algorithms or parameters to unique descriptors. Still, parameter variations (e.g. parameter sweeps) can still be expressed as additional 'workflow settings' in a run. For a given workflow/algorithm/program, it will still be possible to retrieve those settings. Also, general algorithm names can be queried through the textual descriptions, but there is no one-to-one mapping between implementations and general algorithm names.
 
 ## Data/Task scope
-**DataSet** can be
+**Current**
 * plain tables (ARFF)
     * target class(es), positive class part of task description
     * specify the ID (not supported by Arff)
     * NAs encoding, Dates, Sparse mode (supported by Arff)
-* time series data (future work)
-* graph structured data (future work)
-* document collections (future work)
-* images (future work)
-* video (future work)
-* audio (future work)
+
+**Future**
+* time series data
+* graph structured data
+* document collections
+* images
+* video
+* audio
 * HDF5 data: https://mldata.org/about/hdf5/ (see MLdata)
 
 **Supported Machine Learning Tasks:**
