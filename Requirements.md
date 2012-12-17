@@ -3,9 +3,39 @@
 ## Scope
 The goal of OpenML is to share workflows (or individual algorithm implementations) and _runs_ of those workflows, in such a way that these runs can easily be reproduced and verified by others. Sharing workflows happens in a semi-structured way, consisting of exact tool-specific representations, as well as general text-based descriptions of the workflows (which will be used for searching). Sharing runs works in a controlled fashion, in which users download completely defined _tasks_ which must be run locally and for which predictions must be returned to the system. These tasks include exact train and test sets so that results from different workflows/algorithms can be computed on the server, and thus compared with others. 
 
-In effect, OpenML turns experimentation into a data mining challenge. However, we do not hide the test sets. Thus, people can always 'cheat', but this should be clear from the actual workflows, and there will be 'peer review', in the sense that others will be able to up/downvote submitted workflows.
+In effect, OpenML turns experimentation into a data mining challenge. However, we do not hide the test sets. Thus, people can always 'cheat' (or simply make mistakes), but this should be clear from the actual workflows, and there will be 'peer review', in the sense that others will be able to up/downvote submitted workflows.
 
 The semi-structured way of sharing workflows only allows comparison on the workflow/algorithm implementation level, not on parameter level or general algorithm level, since it is currently too hard to map algorithms or parameters to unique descriptors. Still, parameter variations (e.g. parameter sweeps) can still be expressed as additional 'workflow settings' in a run. For a given workflow/algorithm/program, it will still be possible to retrieve those settings. Also, general algorithm names can be queried through the textual descriptions, but there is no one-to-one mapping between implementations and general algorithm names.
+
+## Data/task scope
+**DataSet** can be
+* plain tables (ARFF)
+* * target class(es), positive class part of task description
+* * specify the ID (not supported by Arff)
+* * NAs encoding, Dates, Sparse mode (supported by Arff)
+* time series data (future work)
+* graph structured data (future work)
+* document collections (future work)
+* images (future work)
+* video (future work)
+* audio (future work)
+* HDF5 data: https://mldata.org/about/hdf5/ (see MLdata)
+
+**Supported Machine Learning Tasks:**
+* Regression
+* Classification (Multiclass / Multi-Label)
+**Later:**
+* Time Series classification
+* Time Series Regression
+* Times Series Forecasting
+* Clustering
+* Recommendation
+* Stream Mining
+* Survival Analysis
+* High-Dimensional Data (e.g. GeneExpression / MicroArray), extra because guys are interested in relevant Features more than prediction -- Feature Selection not yet supported
+* Semi-Supervised
+* Text Mining
+
 
 ## Overview
 ![OpenML services](http://expdb.cs.kuleuven.be/expdb/OpenMLservices.png)
@@ -32,34 +62,6 @@ Two-stage upload:
 * columnNr that holds the row-ids (or [auto], extra column is added numbering rows in current order)
 * MD5 checksum
 
-**DataSet** can be
-* plain tables (ARFF)
-* * target class(es), positive class part of task description
-* * specify the ID (not supported by Arff)
-* * NAs encoding, Dates, Sparse mode (supported by Arff)
-* time series data (future work)
-* graph structured data (future work)
-* document collections (future work)
-* images (future work)
-* video (future work)
-* audio (future work)
-* HDF5 data: https://mldata.org/about/hdf5/ (see MLdata)
-
-# Potentially Supported Machine Learning Tasks
-**For now:**
-* Regression
-* Classification (Multiclass / Multi-Label)
-**Later:**
-* Time Series classification
-* Time Series Regression
-* Times Series Forecasting
-* Clustering
-* Recommendation
-* Stream Mining
-* Survival Analysis
-* High-Dimensional Data (e.g. GeneExpression / MicroArray), extra because guys are interested in relevant Features more than prediction -- Feature Selection not yet supported
-* Semi-Supervised
-* Text Mining
 
 
 # Task Schema
