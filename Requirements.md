@@ -10,9 +10,9 @@ The semi-structured way of sharing workflows only allows comparison on the workf
 ## Data/task scope
 **DataSet** can be
 * plain tables (ARFF)
-* * target class(es), positive class part of task description
-* * specify the ID (not supported by Arff)
-* * NAs encoding, Dates, Sparse mode (supported by Arff)
+:* target class(es), positive class part of task description
+:* specify the ID (not supported by Arff)
+:* NAs encoding, Dates, Sparse mode (supported by Arff)
 * time series data (future work)
 * graph structured data (future work)
 * document collections (future work)
