@@ -60,9 +60,9 @@ Two-stage upload:
 
 * **registerWorkflow(workflowDescription)**: Client wants to register a new workflow and uploads its description. This can be a .zip file and an associated textual description. Server does basic checks and returns a workflow ID. Possibly, the workflow is already registered, in that case simply the ID is returned.
 
-* **submitRun(Predictions,workflowID,workflowSetting,taskID)**: Client uploads the predictions obtained for a given task, together with the workflowID and optionally additional workflow settings (e.g. parameter settings). Server computes evaluation measures stated in the task file and returns the computed scores. If no scores are requested, simply acknowledge receipt.
+* **submitRun(Predictions,RunDescription)**: Client uploads the predictions obtained for a given task, together with the workflowID and optionally additional workflow settings (e.g. parameter settings). Server computes evaluation measures stated in the task file and returns the computed scores. If no scores are requested, simply acknowledge receipt.
 
-* **submitScores(Scores,workflowID,workflowSetting,taskID)**: Client uploads locally computed scores (e.g., for new evaluation measures not yet supported by system). Server acknowledges receipt. Marked as future work.
+* **submitScores(Scores,RunDescription)**: Client uploads locally computed scores (e.g., for new evaluation measures not yet supported by system). Server acknowledges receipt. Marked as future work.
 
 ### Operations on web-site
 * Register new dataset: User fills in form with meta-data and uploads file. Website stores it and returns id/url.
