@@ -4,7 +4,9 @@ The major conclusions of last week's discussions are summarized on the [[Require
 ### Instant Messaging
 Please add your accounts to this list: [[IM accounts]]
 
-### OpenML extensions
+### OpenML components
+[[OpenML API]]
+
 [[WEKA extension]]
 
 [[KNIME extension]]
