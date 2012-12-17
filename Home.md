@@ -2,7 +2,7 @@
 The major conclusions of last week's discussions are summarized on the [[Requirements]] page.
 
 ### Instant Messaging
-Please add your accounts to this list: [IM accounts]
+Please add your accounts to this list: [[IM accounts]]
 
 ### OpenML extensions
 [[WEKA extension]]
