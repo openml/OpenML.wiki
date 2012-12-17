@@ -23,7 +23,7 @@ The semi-structured way of sharing workflows only allows comparison on the workf
 * audio
 * HDF5 data: https://mldata.org/about/hdf5/ (see MLdata)
 
-## Task scope
+### Task scope
 **Current**
 * Regression
 * Classification (Multiclass / Multi-Label)
