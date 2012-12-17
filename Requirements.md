@@ -41,18 +41,31 @@ The semi-structured way of sharing workflows only allows comparison on the workf
 ## Overview
 ![OpenML services](http://expdb.cs.kuleuven.be/expdb/OpenMLservices.png)
 
-### Files to be generated
-**Serverside:**
-* Data (ARFF), metadata (XML)
-* Tasks (XML): filled in task schema (+ property values) + repeats and folds (rowID sets)
-
-**Clientside:**
+### Clientside actions
 Two-stage download
 * Search/download tasks (for now, through GUI on website which returns ids)
-* Automatic data download based on task
+* Automatic data download based on task (simply download data referenced by url in the task)
 Two-stage upload:
 * Register/upload workflow description if new
 * Upload Run: Predictions + WorkflowID + WFsettings + TaskID
+
+### Services to be implemented
+*findTask(constraints)*: Client submits a list of constraints (e.g. dataset, evaluation metric, task,...). Server returns all id's for tasks that meet those constraints. In first prototypes, id's can/should be retrieved using a form on the website. 
+*getTask(taskID)*: Client wants to retrieve the task belonging to a certain ID. Server returns an XML file with the complete task.
+*registerWorkflow(workflowDescription)*: Client wants to register a new workflow and uploads its description. This can be a .zip file and an associated textual description. Server does basic checks and returns a workflow ID. Possibly, the workflow is already registered, in that case simply the ID is returned.
+* submitRun(Predictions,workflowID,workflowSetting,taskID)*: Client uploads the predictions obtained for a given task, together with the workflowID and optionally additional workflow settings (e.g. parameter settings). Server computes evaluation measures stated in the task file and returns the computed scores. If no scores are requested, simply acknowledge receipt.
+* submitScores(Scores,workflowID,workflowSetting,taskID)*: Client uploads locally computed scores (e.g., for new evaluation measures not yet supported by system). Server acknowledges receipt. Marked as future work.
+
+### Files to be generated
+**Server side:**
+* Data (ARFF), metadata (XML)
+* Tasks (XML): filled in task schema (+ property values) + repeats and folds (rowID sets)
+
+**Client side:**
+* Formal workflow description: tool-specific, as single file (e.g. .zip archive)
+* Textual workflow description: user comments + auto-generated list of components (nodes/operators/modules) and textual descriptions thereof (glossaries, help pages, papers).
+* Predictions (ARFF): predictions for each instance, marked by repeat/fold, plus class confidences if appropriate
+* Scores (?): not decided yet how to do this
 
 ## Types of Data Sets
 **DataSetDescription** (meta-file) contains
