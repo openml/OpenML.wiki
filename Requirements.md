@@ -105,6 +105,7 @@ Two-stage upload:
 * Scores (?): future work, not decided yet how to do this
 
 ## Data exchange formats
+Example files are available in the github repository
 ### DataSetDescription (a.k.a. dataset meta-data) - XML file
 * title, author, description, etc. (Dublin Core)
 * link to DataSet (URI) - either on OpenML server or MLData or ...
