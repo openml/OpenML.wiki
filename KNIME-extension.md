@@ -1,0 +1,1 @@
+Page for documenting the KNIME extension
