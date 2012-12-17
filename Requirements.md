@@ -1,0 +1,155 @@
+# Requirements for the OpenML Database and API
+
+## Types of Data Sets
+**DataSetDescription** (meta-file) contains
+* title, author, description, etc. (Dublin Core)
+* link to DataSet (URI) - either on OpenML server or MLData or ...
+* licence
+* default target column(s), can be overruled by task
+* columnNr that holds the row-ids (or [auto], extra column is added numbering rows in current order)
+* MD5 checksum
+
+**DataSet** can be
+* plain tables (ARFF)
+* * target class(es), positive class part of task description
+* * specify the ID (not supported by Arff)
+* * NAs encoding, Dates, Sparse mode (supported by Arff)
+* time series data (future work)
+* graph structured data (future work)
+* document collections (future work)
+* images (future work)
+* video (future work)
+* audio (future work)
+* HDF5 data: https://mldata.org/about/hdf5/ (see MLdata)
+
+# Potentially Supported Machine Learning Tasks
+**For now:**
+* Regression
+* Classification (Multiclass / Multi-Label)
+**Later:**
+* Time Series classification
+* Time Series Regression
+* Times Series Forecasting
+* Clustering
+* Recommendation
+* Stream Mining
+* Survival Analysis
+* High-Dimensional Data (e.g. GeneExpression / MicroArray), extra because guys are interested in relevant Features more than prediction -- Feature Selection not yet supported
+* Semi-Supervised
+* Text Mining
+
+![OpenML services](http://expdb.cs.kuleuven.be/expdb/OpenMLservices.png)
+
+# Task Schema
+Stored as XSD, shown in GUI for editing by user (website form or workbench view)
+* Target Column(s)
+* Preferred performance measure (e.g. accuracy, AUC), Maybe multiple ones (-> Multi-Criteria scenario)
+* Resampling method (at least for supervised): CV, Hold out, Subsampling
+* What should be predicted: labels, probabilities, scores, multi-labels, real-valued
+* Custom Annotation/Properties
+Should have recommended settings (defaults) depending on the dataset
+
+# Files to be generated
+**Serverside:**
+* Data (ARFF), metadata (XML)
+* Tasks (XML): filled in task schema (+ property values) + repeats and folds (rowID sets)
+
+**Clientside:**
+Two-stage download
+* Search/download tasks (for now, through GUI on website which returns ids)
+* Automatic data download based on task
+Two-stage upload:
+* Register/upload workflow description if new
+* Upload Run: Predictions + WorkflowID + WFsettings + TaskID
+
+Workflow description:
+* Tool-specific representation
+* Free text description of workflow, structured by operators
+
+# Proposed Data Structure
+TaskTemplates define what you want to do (prediction, clustering, …)
+free text description
+linked data sets of different roles (training data, test data, x-val partition)
+properties from fixed but extensible vocabulary:
+task type (see above)
+validation method (x-validation, holdout set, …)
+performance metric (accuracy, precision, …)
+custom properties (=key-value-pairs)? -> e.g. target column
+later, properties may have dependencies (number of folds only relevant if validation method is x-validation; cost matrix only if using cost-sensitive performance metric)
+tags
+Properties are typed (numeric, boolean, strings, categorical)
+Tasks assign values to the properties and data links of Task Templates
+A Workflow solves a Task and has:
+reference to Task, where the Task can be anonymous, in which case only a TaskTemplate is picked and values are assigned to the properties
+Dublin core meta data (author, …)
+workflow in native representation of the tool that generated it
+What is actually a workflow in R?
+list of operations that can be used for searching (“operators”, “nodes”, whatsoever) and parameters; use native names as used by the tool (with namespace); may have mapping (“J48” is a “DecisionTree” is a “ClassificationAlgorithm” if someone is willing to set up this ontology; part of that exists); alternative: full ExpML representation;
+license from a predefined list, creative commons etc.
+further links to publications etc.
+user data: can be anything; uninterpreted by the system but available for retrieval
+Workflow dump: dumped text
+Workflow meta-data (optional)
+list of operators
+per operator, parameter settings
+Runs are attached to a Workflow; runs can be executions of the entire workflow at top level or at sub-levels of workflows, e.g. at data set loop level, x-val fold level, etc.
+changed parameters: for each parameter that has changed in the run as compared to the original Workflow, a triple <operator-identifier, parameter-key, parameter-value>.
+inputs (data ids with reference to data link roles as defined in the picked task)
+results (data ids with reference to data link roles as defined in the picked task)
+prediction data set (stored in the same way as other data sets; need data format to identify columns with class confidences)
+performance metrics (values with fixed vocabulary, e.g. “accuracy”, “f-measure”, …)
+two scenarios
+Parameter-free workflow, only dataset changes (comparable results) 
+Parameter-variation study, user is allowed to (optimistic results)
+Controlled experimentation
+
+Data downloaded from server has id
+Task contains target columns, preferred evaluation measures
+Id is used to retrieve train/test splits based on selected evaluation method
+Evaluation measure can be selected from a list (10xCV, 10x10CV, LoO,...) or user can define her own train/test splits
+Predictions are uploaded to server, linked to row-id
+Predictions are linked to workflow
+User adds specific node/operator to workflow to run controlled experimentation
+Upload
+
+Upload predictions
+Upload evaluations computed by workbench -> for unstandard evaluations (option)
+Upload native workflow representation + list of ‘components’ + which is the learner + comment field?
+Native representations: Rcode+Rveriosn,packages,packageVersions, packagesLoaded
+Components: Nodes/Operators/WekaClassifiers/Rpackages (+Luis)
+
+Webinterface
+
+User can deprecate/delete old workflows
+Free text search -> returns “experiments” -> workflows + resultfiles
+Text keyword -> search for workflows that mention those keywords (fuzzy matching - Lucene), see RSeek
+
+
+Webservices
+download dataset meta-data(data_id)
+upload dataset
+upload algorithm/workflow
+upload results
+
+
+Tomorrow
+* use case check: what interesting stuff can we do, what’s not possible
+* finish data format
+* task template
+* web services specification
+
+
+Metrics we want to measure
+
+Regression
+(R)MSE,
+MAE 
+R^2
+
+Classification
+Acc, ErrRate
+AUC
+TPR, TNR, FNR, etc
+F1, G-mean
+Balanced Err = Mean Class Error
+Mean Cost / Gain (Depending on Matrix)
