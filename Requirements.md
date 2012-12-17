@@ -45,6 +45,7 @@ The semi-structured way of sharing workflows only allows comparison on the workf
 Two-stage download
 * Search/download tasks (for now, through GUI on website which returns ids)
 * Automatic data download based on task (simply download data referenced by url in the task)
+
 Two-stage upload:
 * Register/upload workflow description if new
 * Upload Run: Predictions + WorkflowID + WFsettings + TaskID
