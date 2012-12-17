@@ -43,7 +43,7 @@ The semi-structured way of sharing workflows only allows comparison on the workf
 ## Overview
 ![OpenML services](http://expdb.cs.kuleuven.be/expdb/OpenMLservices.png)
 
-### Clientside actions
+### Client-side actions
 Two-stage download
 * Search/download tasks (for now, through GUI on website which returns ids)
 * Automatic data download based on task (simply download data referenced by url in the task)
@@ -52,7 +52,7 @@ Two-stage upload:
 * Register/upload workflow description if new
 * Upload Run: Predictions + WorkflowID + WFsettings + TaskID
 
-### Services to be implemented
+### Server-side services to be implemented
 **findTask(constraints)**: Client submits a list of constraints (e.g. dataset, evaluation metric, task,...). Server returns all id's for tasks that meet those constraints. In first prototypes, id's can/should be retrieved using a form on the website. 
 
 **getTask(taskID)**: Client wants to retrieve the task belonging to a certain ID. Server returns an XML file with the complete task.
@@ -63,19 +63,48 @@ Two-stage upload:
 
 **submitScores(Scores,workflowID,workflowSetting,taskID)**: Client uploads locally computed scores (e.g., for new evaluation measures not yet supported by system). Server acknowledges receipt. Marked as future work.
 
-### Files to be generated
+### Operations on web-site
+* Register new dataset: User fills in form with meta-data and uploads file. Website stores it and returns id/url.
+* Search workflows: User types search query with textual keywords (searches text dumps and/or tags). Based on fuzzy matching, Apache Lucene? Similar to Rseek?
+* Compare workflows: Simple comparison feature that compares implementations on different datasets.
+* Find tasks: User defines constraints (e.g. dataset, evaluation measures,...), Website returns ID's of matching tasks. This may involve generating tasks on the fly (e.g. if no task for that dataset is defined).
+* Vote workflow: User upvotes/downvotes workflow.
+* Deprecate workflow: Author of workflow deprecates/deletes his/her workflows (e.g. because of critical bugs).
+
+### Initial set of evaluation measures
+**Regression**
+* mean_squared_error
+* root_mean_squared_error
+* mean_absolute_error
+* r_squared
+
+**Classification**
+* predictive_accuracy
+* error_rate
+* area_under_ROC_curve
+* true_positive_rate
+* true_negative_rate
+* false_positive_rate
+* false_negative_rate
+* confusion_matrix -> define format
+* f_measure
+* g_mean
+* balanced_error (Mean Class Error)
+* mean_cost, mean_gain (Depending on Cost Matrix)
+
+## Files to be generated
 **Server side:**
 * Data (ARFF), metadata (XML)
 * Tasks (XML): filled in task schema (+ property values) + repeats and folds (rowID sets)
 
 **Client side:**
-* Formal workflow description: tool-specific, as single file (e.g. .zip archive)
-* Textual workflow description: user comments + auto-generated list of components (nodes/operators/modules) and textual descriptions thereof (glossaries, help pages, papers).
+* Workflow implementation: tool-specific formal workflow description, as single file (e.g. .zip archive)
+* Workflow description: user comments + auto-generated list of components (nodes/operators/modules) and textual descriptions thereof (glossaries, help pages, papers).
 * Predictions (ARFF): predictions for each instance, marked by repeat/fold, plus class confidences if appropriate
-* Scores (?): not decided yet how to do this
+* Scores (?): future work, not decided yet how to do this
 
-## Types of Data Sets
-**DataSetDescription** (meta-file) contains
+## Data exchange formats
+### DataSetDescription (a.k.a. dataset meta-data) - XML file
 * title, author, description, etc. (Dublin Core)
 * link to DataSet (URI) - either on OpenML server or MLData or ...
 * licence
@@ -83,106 +112,58 @@ Two-stage upload:
 * columnNr that holds the row-ids (or [auto], extra column is added numbering rows in current order)
 * MD5 checksum
 
-
-
-# Task Schema
-Stored as XSD, shown in GUI for editing by user (website form or workbench view)
+### TaskSchema (a.k.a. task template) - XSD file
+Defines what you want to do / the 'challenge' to be answered. Shown in some GUI for editing by user (website form or workbench view). Should have recommended settings (defaults) depending on the dataset.
+* Description (free text, explains what the task is for)
 * Target Column(s)
-* Preferred performance measure (e.g. accuracy, AUC), Maybe multiple ones (-> Multi-Criteria scenario)
-* Resampling method (at least for supervised): CV, Hold out, Subsampling
-* What should be predicted: labels, probabilities, scores, multi-labels, real-valued
-* Custom Annotation/Properties
-Should have recommended settings (defaults) depending on the dataset
+* Task type (fixed but extensible)
+* Preferred performance measures (e.g. accuracy, AUC), maybe Multi-Criteria measures (fixed but extensible)
+* Resampling method (at least for supervised): CV, Hold out, Subsampling (fixed but extensible)
+* What should be predicted: labels, probabilities, scores, multi-labels, real-valued (fixed but extensible)
+* Custom Annotation/Properties (e.g. cost matrix, future work)
+* Tags
 
+### Task - XML file
+* Same structure as task schema, with values assigned to all properties
+* Dataset url
+* Repeats/Folds (row-id lists) - also store on server with url (linked data)?
+ 
+### Workflow implementation - ZIP file
+Tool-specific (native) representation (workflow/script/program)
+Needs to be defined for R: Rcode+Rversion,packages,packageVersions,packagesLoaded?
 
-Workflow description:
-* Tool-specific representation
-* Free text description of workflow, structured by operators
+### Workflow description - XML file
+* Dublin core meta data (author, ...)
+* Version numbers
+* Dependencies
+* Licence (fixed but extensible)
+* Link to publication
+* User description (uninterpreted)
+* List of operators/nodes, with:
+    * Operator name, version
+    * Textual descriptions (glossaries, help pages)
+    * List of parameter settings (optional, native parameter names)
+    * Mapping to ontology (optional, if mapping exists)
 
-# Proposed Data Structure
-TaskTemplates define what you want to do (prediction, clustering, …)
-free text description
-linked data sets of different roles (training data, test data, x-val partition)
-properties from fixed but extensible vocabulary:
-task type (see above)
-validation method (x-validation, holdout set, …)
-performance metric (accuracy, precision, …)
-custom properties (=key-value-pairs)? -> e.g. target column
-later, properties may have dependencies (number of folds only relevant if validation method is x-validation; cost matrix only if using cost-sensitive performance metric)
-tags
-Properties are typed (numeric, boolean, strings, categorical)
-Tasks assign values to the properties and data links of Task Templates
-A Workflow solves a Task and has:
-reference to Task, where the Task can be anonymous, in which case only a TaskTemplate is picked and values are assigned to the properties
-Dublin core meta data (author, …)
-workflow in native representation of the tool that generated it
-What is actually a workflow in R?
-list of operations that can be used for searching (“operators”, “nodes”, whatsoever) and parameters; use native names as used by the tool (with namespace); may have mapping (“J48” is a “DecisionTree” is a “ClassificationAlgorithm” if someone is willing to set up this ontology; part of that exists); alternative: full ExpML representation;
-license from a predefined list, creative commons etc.
-further links to publications etc.
-user data: can be anything; uninterpreted by the system but available for retrieval
-Workflow dump: dumped text
-Workflow meta-data (optional)
-list of operators
-per operator, parameter settings
-Runs are attached to a Workflow; runs can be executions of the entire workflow at top level or at sub-levels of workflows, e.g. at data set loop level, x-val fold level, etc.
-changed parameters: for each parameter that has changed in the run as compared to the original Workflow, a triple <operator-identifier, parameter-key, parameter-value>.
-inputs (data ids with reference to data link roles as defined in the picked task)
-results (data ids with reference to data link roles as defined in the picked task)
-prediction data set (stored in the same way as other data sets; need data format to identify columns with class confidences)
-performance metrics (values with fixed vocabulary, e.g. “accuracy”, “f-measure”, …)
-two scenarios
-Parameter-free workflow, only dataset changes (comparable results) 
-Parameter-variation study, user is allowed to (optimistic results)
-Controlled experimentation
+### Run meta-data - XML file
+* Link to predictions file
+* task id
+* workflow id
+* changed parameters: for each parameter that has changed in the run as compared to the original Workflow, a triple <operator-identifier, parameter-key, parameter-value>
+* Scenario: controlled (comparable results, test sets not touched before evaluation) or free (user can use data as she sees fit, results not comparable).
 
-Data downloaded from server has id
-Task contains target columns, preferred evaluation measures
-Id is used to retrieve train/test splits based on selected evaluation method
-Evaluation measure can be selected from a list (10xCV, 10x10CV, LoO,...) or user can define her own train/test splits
-Predictions are uploaded to server, linked to row-id
-Predictions are linked to workflow
-User adds specific node/operator to workflow to run controlled experimentation
-Upload
+### Dataset - ARFF file
+* ARFF description of the dataset
+* In comments: dataset id
+* Always indicate NA's encoding, Dates, Sparse mode
 
-Upload predictions
-Upload evaluations computed by workbench -> for unstandard evaluations (option)
-Upload native workflow representation + list of ‘components’ + which is the learner + comment field?
-Native representations: Rcode+Rveriosn,packages,packageVersions, packagesLoaded
-Components: Nodes/Operators/WekaClassifiers/Rpackages (+Luis)
+### Predictions - ARFF file
+* In comments: task id
+* Pre-defined columns for repeats, folds, row_id, predictions per target (class or numeric value), class confidences per class
 
-Webinterface
+### Scores - ARFF/XML file
+* Not defined yet
+* performance metrics (values with fixed vocabulary, e.g. “accuracy”, “f-measure”, ...)
 
-User can deprecate/delete old workflows
-Free text search -> returns “experiments” -> workflows + resultfiles
-Text keyword -> search for workflows that mention those keywords (fuzzy matching - Lucene), see RSeek
-
-
-Webservices
-download dataset meta-data(data_id)
-upload dataset
-upload algorithm/workflow
-upload results
-
-
-Tomorrow
-* use case check: what interesting stuff can we do, what’s not possible
-* finish data format
-* task template
-* web services specification
-
-
-Metrics we want to measure
-
-Regression
-(R)MSE,
-MAE 
-R^2
-
-Classification
-Acc, ErrRate
-AUC
-TPR, TNR, FNR, etc
-F1, G-mean
-Balanced Err = Mean Class Error
-Mean Cost / Gain (Depending on Matrix)
+## Naming convention
+All named entities are named using lowercase_underscore
