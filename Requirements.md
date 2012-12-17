@@ -1,5 +1,24 @@
 # Requirements for the OpenML Database and API
 
+![OpenML services](http://expdb.cs.kuleuven.be/expdb/OpenMLservices.png)
+
+## Overview
+The goal of the system is to share workflows (or individual algorithm implementations) and _runs_ of those workflows in a controlled fashion
+
+
+### Files to be generated
+**Serverside:**
+* Data (ARFF), metadata (XML)
+* Tasks (XML): filled in task schema (+ property values) + repeats and folds (rowID sets)
+
+**Clientside:**
+Two-stage download
+* Search/download tasks (for now, through GUI on website which returns ids)
+* Automatic data download based on task
+Two-stage upload:
+* Register/upload workflow description if new
+* Upload Run: Predictions + WorkflowID + WFsettings + TaskID
+
 ## Types of Data Sets
 **DataSetDescription** (meta-file) contains
 * title, author, description, etc. (Dublin Core)
@@ -38,7 +57,6 @@
 * Semi-Supervised
 * Text Mining
 
-![OpenML services](http://expdb.cs.kuleuven.be/expdb/OpenMLservices.png)
 
 # Task Schema
 Stored as XSD, shown in GUI for editing by user (website form or workbench view)
@@ -49,18 +67,6 @@ Stored as XSD, shown in GUI for editing by user (website form or workbench view)
 * Custom Annotation/Properties
 Should have recommended settings (defaults) depending on the dataset
 
-# Files to be generated
-**Serverside:**
-* Data (ARFF), metadata (XML)
-* Tasks (XML): filled in task schema (+ property values) + repeats and folds (rowID sets)
-
-**Clientside:**
-Two-stage download
-* Search/download tasks (for now, through GUI on website which returns ids)
-* Automatic data download based on task
-Two-stage upload:
-* Register/upload workflow description if new
-* Upload Run: Predictions + WorkflowID + WFsettings + TaskID
 
 Workflow description:
 * Tool-specific representation
