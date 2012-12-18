@@ -1,9 +1,7 @@
 ## Skype
-Joaquin: joaquin.vanschoren
-
+Joaquin: joaquin.vanschoren<br/>
 Jan: Zwaaikom
 
 ## Google
-Joaquin: joaquin.vanschoren@gmail.com
-
+Joaquin: joaquin.vanschoren@gmail.com<br/>
 Jan: janvanrijn@gmail.com
