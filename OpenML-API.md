@@ -1,4 +1,6 @@
 ## Services (work in progress)
+Full documentation on: http://expdb.cs.kuleuven.be/expdb/apidocs.php
+
 ### getTaskById(taskID) -- (in progres, by Jan)
 Url: http://expdb.cs.kuleuven.be/expdb/api/?f=getTaskById&id=<taskID>
 Params: taskID (GET)
