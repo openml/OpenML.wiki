@@ -1,11 +1,17 @@
 # Requirements for the OpenML Database and API
 
 ## Scope
-The goal of OpenML is to share workflows (or individual algorithm implementations) and _runs_ of those workflows, in such a way that these runs can easily be reproduced and verified by others. Sharing workflows happens in a semi-structured way, consisting of exact tool-specific representations, as well as general text-based descriptions of the workflows (which will be used for searching). Sharing runs works in a controlled fashion, in which users download completely defined _tasks_ which must be run locally and for which predictions must be returned to the system. These tasks include exact train and test sets so that results from different workflows/algorithms can be computed on the server, and thus compared with others. 
+OpenML is a platform that allows machine learning researchers and practitioners to share their workflows and programs (in short, **implementations**(?)) with the community, as well as the results of **runs** of those implementations, in such a way that these results can easily be reproduced and verified by others. 
 
-In effect, OpenML turns experimentation into a data mining challenge. However, we do not hide the test sets. Thus, people can always 'cheat' (or simply make mistakes), but this should be clear from the actual workflows, and there will be 'peer review', in the sense that others will be able to up/downvote submitted workflows.
+Implementations are shared by uploading two files. The first is a simple archive (e.g. a ZIP archive), containing source code or formal workflow descriptions. This should allow others to rerun the implementation. The second is an associated meta-data file. This contains author and versioning information, as well as textual descriptions of what the implementation does, and optionally descriptions of any subcomponents (e.g. workflow components) or parameter settings. 
 
-The semi-structured way of sharing workflows only allows comparison on the workflow/algorithm implementation level, not on parameter level or general algorithm level, since it is currently too hard to map algorithms or parameters to unique descriptors. Still, parameter variations (e.g. parameter sweeps) can still be expressed as additional 'workflow settings' in a run. For a given workflow/algorithm/program, it will still be possible to retrieve those settings. Also, general algorithm names can be queried through the textual descriptions, but there is no one-to-one mapping between implementations and general algorithm names.
+Sharing runs works in a controlled fashion. Users can define **tasks** through a template (or simply download existing tasks). A task defines all input data, parameter settings and expected output data. A run should read this task and return the output data. For certain task types, we provide additional support by storing the results in an organised way so that they can be queried.
+
+For instance, for predictive classification, exact train- and test sets are given as input data and predictions are expected as output data. In addition to storing these predictions, we also calculate evaluation measures on them which are stored for future querying.
+
+OpenML thus allows people to set tasks, and challenge others to find novel/better ways of addressing that task. The goal here is to engender collaboration and open research. It should also be possible for people to comment on the work of others (peer review). 
+
+It will be possible for users to query for implementations (using keywords), retrieve all workflows that ran on the same tasks and their results, and (for some task types) compare the results of those runs.
 
 ### Data scope
 **Current**
