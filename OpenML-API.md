@@ -2,7 +2,7 @@
 Full documentation on: http://expdb.cs.kuleuven.be/expdb/apidocs.php
 
 ## To get started:
-### openml.task.search(task_id) --
+### openml.task.search(task_id)
 Url: http://expdb.cs.kuleuven.be/expdb/api/?f=openml.task.search&task_id=<task_id>
 Params: task_id (GET), e.g. task_id=1 gives you the test task for Iris
 Client wants to retrieve the task belonging to a certain ID. Server returns an XML file with the complete task, or in case of failure a two line string, containing error code 0 on the first line and the error message on the second line. 
