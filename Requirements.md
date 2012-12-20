@@ -60,15 +60,8 @@ Two-stage upload:
 * Upload Run: Predictions + WorkflowID + WFsettings + TaskID
 
 ### Server-side services to be implemented
-* **findTask(constraints)**: Client submits a list of constraints (e.g. dataset, evaluation metric, task,...). Server returns all id's for tasks that meet those constraints. In first prototypes, id's can/should be retrieved using a form on the website. 
-
-* **getTask(taskID)**: Client wants to retrieve the task belonging to a certain ID. Server returns an XML file with the complete task.
-
-* **registerWorkflow(workflowImplementation, workflowDescription)**: Client wants to register a new workflow and uploads its description. This can be a .zip file and an associated textual description. Server does basic checks and returns a workflow ID. Possibly, the workflow is already registered, in that case simply the ID is returned.
-
-* **submitRun(Predictions,RunDescription)**: Client uploads the predictions obtained for a given task, together with the workflowID and optionally additional workflow settings (e.g. parameter settings). Server computes evaluation measures stated in the task file and returns the computed scores. If no scores are requested, simply acknowledge receipt.
-
-* **submitScores(Scores,RunDescription)**: Client uploads locally computed scores (e.g., for new evaluation measures not yet supported by system). Server acknowledges receipt. Marked as future work.
+Overview available on: http://expdb.cs.kuleuven.be/expdb/apidocs.php
+Documented services are implemented, others still under development...
 
 ### Operations on web-site
 * **Register new dataset**: User fills in form with meta-data and uploads file. Website stores it and returns id/url.
@@ -120,21 +113,49 @@ Example files are available in the github repository
 * columnNr that holds the row-ids (or [auto], extra column is added numbering rows in current order)
 * MD5 checksum
 
-### TaskSchema (a.k.a. task template) - XSD file
-Defines what you want to do / the 'challenge' to be answered. Shown in some GUI for editing by user (website form or workbench view). Should have recommended settings (defaults) depending on the dataset.
-* Description (free text, explains what the task is for)
-* Target Column(s)
-* Task type (fixed but extensible)
-* Preferred performance measures (e.g. accuracy, AUC), maybe Multi-Criteria measures (fixed but extensible)
-* Resampling method (at least for supervised): CV, Hold out, Subsampling (fixed but extensible)
-* What should be predicted: labels, probabilities, scores, multi-labels, real-valued (fixed but extensible)
-* Custom Annotation/Properties (e.g. cost matrix, future work)
-* Tags
+### TaskTemplate - XSD file (?)
+Defines what you want to do / the 'challenge' to be answered. Templete is shown in some GUI for editing by user (website form or workbench view). Concretising a template creates a TaskType
+* Task name
+* Description (text, what is the task about?)
+* Inputs
+  * Input name, description
+  * Data type (data set, document, image, etc.) - list freely extensible
+  * Role (training data, test data, fold identifiers, etc.)  - list freely extensible
+* Outputs
+  * Output name, description
+  * Data type (data set, document, image, etc.) - list freely extensible
+  * Role (predictions, scores, selected attributes, etc.)  - list freely extensible
+  * Upload flag (should/can output data be shared, only ARFF for now), if so, also define:
+  * Shared data columns (column name, meaning, type (e.g. numeric))
+  * Shared data row (description of what is in a row)
+* Parameters
+  * Parameter name, description
+  * Data type (integer, real, boolean, selection from a choice of options)
+  * Dependencies
+
+### TaskType (example) - XSD file
+Concretizes a template to define a certain task - should be a special case of the Task Template (currently isn't)
+* Name: "Supervised Classification"
+* Description "Build a classification model for the input dataset, evaluate it, and return predictions"
+* Parameters
+  * Target Column(s): comma-separated list of target columns
+  * Evaluation method: comma-separated list of evaluation method (CV, Hold out, Subsampling, Bootstrapping)
+  * Number of repeats (positive integer)
+  * Number of fold (positive integer) - dependency: only for CV
+  * Performance measures: comma-separated list of preferred performance measures
+* Input
+  * data: Dataset of labeled observations (ARFF)
+  * train-test-sets: Train/test sets associated with the selected evaluation method
+* Output
+  * Predictions (ARFF file)
+    * Column repeat (integer): id of the repeat as stated in train-test-sets
+    * Column fold (integer, optional): id of the fold as stated in train-test-sets
+    * Column rowid (integer): row-id of the prediction
+    * Column prediction (string): predicted class
+    * Column confidence.{classname} (numeric, optional): class confidence for probabilistic models, one column per class 
 
 ### Task - XML file
-* Same structure as task schema, with values assigned to all properties
-* Dataset url
-* Repeats/Folds (row-id lists) - also store on server with url (linked data)?
+* Same structure as task type, with values assigned to all properties
  
 ### Workflow implementation - ZIP file
 Tool-specific (native) representation (workflow/script/program)
