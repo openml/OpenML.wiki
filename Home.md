@@ -1,5 +1,6 @@
 ### Overview
 The major conclusions of last week's discussions are summarized on the [[Requirements]] page.
+
 Ideas for future work: [[Feature requests]]
 
 ### Instant Messaging
