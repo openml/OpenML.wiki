@@ -1,3 +1,7 @@
+
+***
+
+
 ## Getting a task
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
