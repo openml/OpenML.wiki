@@ -1,5 +1,5 @@
 # Overview
-* [Getting a task](#gettask)
+* [Getting a machine learning task](#gettask)
 * [Getting a dataset](#getdata)
 * [Getting an implementation](#getimpl)
 * [Authenticate user](#auth)
@@ -8,7 +8,7 @@
 * [Sharing a run](#sharerun)
 * [Checking an implementation](#checkimpl)
 
-## <a id="gettask"></a> Getting a task
+## <a id="gettask"></a> Getting a machine learning task
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
 A user has queried the OpenML Website for tasks, and now wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
