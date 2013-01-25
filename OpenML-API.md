@@ -8,16 +8,15 @@ A task_id is sent to the [openml.tasks.search](http://expdb.cs.kuleuven.be/expdb
 ##### Task.XML 
 A task defines exactly what input data is given to, and what output data is expected from the implementation. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/task.xsd).
 
-Example:
+Minimal example:
 ```xml
 <oml:task xmlns:oml="http://open-ml.org/openml">
 	<oml:task_id>1234</oml:task_id>
 	<oml:task_type>Supervised Classification</oml:task_type>
-	<!-- <oml:parameter name="bla">...</oml:parameter> -->
 	<oml:input name="source_data">
 		<oml:data_set>
 			<oml:data_set_id>1</oml:data_set_id>
-			<oml:target_feature>class</oml:target_feature> <!-- can be more than 1 element -->
+			<oml:target_feature>class</oml:target_feature>
 		</oml:data_set>
 	</oml:input>
 	<oml:input name="estimation_procedure">
@@ -26,11 +25,10 @@ Example:
 			<oml:data_splits_id>1001</oml:data_splits_id>
 			<oml:parameter name="number_repeats">2</oml:parameter>
 			<oml:parameter name="number_folds">10</oml:parameter>
-			<oml:parameter name="stratified_sampling">true</oml:parameter>
 		</oml:estimation_procedure>
 	</oml:input>
 	<oml:input name="evaluation_measures">  
-		<oml:evaluation_measures> <!-- in order of importance -->
+		<oml:evaluation_measures>
 			<oml:evaluation_measure>predictive_accuracy</oml:evaluation_measure>
 		</oml:evaluation_measures>
 	</oml:input>
