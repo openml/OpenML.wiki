@@ -1,7 +1,7 @@
 # Overview
 * "Get X":#getX
 * "Missing ruby.h file":#ruby_h
-
+* "What are goals of this project?":#goals
 
 
 
@@ -55,7 +55,7 @@ Minimal example:
 ```
 
 ***
-
+h4. <a name="goals">Q:</a> What are the goals of this project?  Why does this project exist?
 ## <a name="getX"></a>Get X
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
