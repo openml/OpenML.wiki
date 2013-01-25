@@ -4,8 +4,7 @@
 A user has queried the OpenML Website for tasks, and now wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
 
 ##### Service: [openml.tasks.search](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_tasks_search) 
-Requires only the task_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_tasks_search) 
-http://expdb.cs.kuleuven.be/expdb/api/?f=openml.data.description&data_id=1
+Requires only the task_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.data.description&data_id=1)
 
 ##### Returned file: Task.XML 
 A task defines exactly what input data is given to, and what output data is expected from the implementation. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/task.xsd).
