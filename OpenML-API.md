@@ -1,7 +1,11 @@
 # Overview
 * [Getting a task](#gettask)
-* [Get X](#getx)
-
+* [Getting a dataset](#getdata)
+* [Getting an implementation](#getimpl)
+* [Authenticate user](#auth)
+* [Sharing a dataset](#sharedata)
+* [Sharing an implementation](#shareimpl)
+* [Sharing a run](#sharerun)
 
 ## <a id="gettask"></a> Getting a task
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
