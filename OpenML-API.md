@@ -46,3 +46,19 @@ Minimal example:
 	</oml:output>
 </oml:task>
 ```
+
+## Get X
+![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
+
+Bla
+
+#### Service: [openml.tasks.search](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_tasks_search) 
+Requires only the task_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.tasks.search&task_id=1)
+
+#### Returned file: Task.XML 
+A task defines exactly what input data is given to, and what output data is expected from the implementation. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/task.xsd) for details.
+
+Minimal example:
+```xml
+<oml:task xmlns:oml="http://open-ml.org/openml">
+```xml
