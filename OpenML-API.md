@@ -1,4 +1,4 @@
-### Getting a task
+## Getting a task
 Use case: a user has queried the OpenML Website for tasks, and now wants the workbench to load a specific task.
 
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
