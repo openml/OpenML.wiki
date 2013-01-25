@@ -52,8 +52,8 @@ Minimal example:
 ```
 
 ***
-h4. <a name="goals">Q:</a> What are the goals of this project?  Why does this project exist?
-## <a name="getX"></a>Get X
+
+## Get X
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
 Bla
