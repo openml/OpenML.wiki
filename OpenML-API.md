@@ -2,7 +2,7 @@
 * "Get X":#getX
 * "Missing ruby.h file":#ruby_h
 * "What are goals of this project?":#goals
-
+[Get X](#Get X)
 
 
 ## Getting a task
