@@ -9,7 +9,7 @@
 * [Checking an implementation](#checkimpl)
 
 ## <a id="gettask"></a> Getting a machine learning task
-![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
+![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.tasks.search.png)
 
 A user has queried the OpenML Website for tasks, and now wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
 
@@ -60,42 +60,41 @@ Minimal example:
 ***
 
 ## <a id="getdata"></a> Getting a dataset
-![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.data.description.png)
+![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.description.png)
 #### Service: [openml.data.description](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_description) 
 
 ***
 
 ## <a id="getimpl"></a> Getting an implementation
-![implementation.get](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.implementation.get.png)
+![implementation.get](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.get.png)
 #### Service: [openml.implementation.get](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_get) 
 
 ***
 
 ## <a id="auth"></a> Authenticate User
-![authenticate](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.authenticate.png)
+![authenticate](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.authenticate.png)
 #### Service: [openml.authenticate](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_authenticate) 
 
 ***
 
 ## <a id="sharedata"></a> Sharing a dataset
-![data.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.data.upload)
+![data.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.upload)
 #### Service: [openml.data.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_upload) 
 
 ***
 
 ## <a id="shareimple"></a> Sharing an implementation
-![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.implementation.upload)
+![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.upload)
 #### Service: [openml.implementation.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_upload) 
 
 ***
 
 ## <a id="sharerun"></a> Sharing a run
-![run.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.run.upload)
+![run.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.run.upload)
 #### Service: [openml.run.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_run_upload) 
 
 ***
 
 ## <a id="checkimpl"></a> Checking an implementation
-![implementation.check](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.implementation.check)
+![implementation.check](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.check)
 #### Service: [openml.implementation.check](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_check) 
-
