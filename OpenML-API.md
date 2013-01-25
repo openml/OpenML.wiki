@@ -6,6 +6,7 @@
 * [Sharing a dataset](#sharedata)
 * [Sharing an implementation](#shareimpl)
 * [Sharing a run](#sharerun)
+* [Checking an implementation](#checkimpl)
 
 ## <a id="gettask"></a> Getting a task
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
@@ -58,18 +59,43 @@ Minimal example:
 
 ***
 
-## <a id="getx"></a> Get X
-![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
+## <a id="getdata"></a> Getting a dataset
+![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.data.description.png)
+#### Service: [openml.data.description](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_description) 
 
-Bla
+***
 
-#### Service: [openml.tasks.search](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_tasks_search) 
-Requires only the task_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.tasks.search&task_id=1)
+## <a id="getimpl"></a> Getting an implementation
+![implementation.get](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.implementation.get.png)
+#### Service: [openml.implementation.get](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_get) 
 
-#### Returned file: Task.XML 
-A task defines exactly what input data is given to, and what output data is expected from the implementation. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/task.xsd) for details.
+***
 
-Minimal example:
-```xml
-<oml:task xmlns:oml="http://open-ml.org/openml">
-```xml
+## <a id="auth"></a> Authenticate User
+![authenticate](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.authenticate.png)
+#### Service: [openml.authenticate](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_authenticate) 
+
+***
+
+## <a id="sharedata"></a> Sharing a dataset
+![dataset.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.dataset.upload)
+#### Service: [openml.dataset.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_dataset_upload) 
+
+***
+
+## <a id="shareimple"></a> Sharing an implementation
+![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.implementation.upload)
+#### Service: [openml.implementation.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_upload) 
+
+***
+
+## <a id="sharerun"></a> Sharing a run
+![run.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.run.upload)
+#### Service: [openml.run.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_run_upload) 
+
+***
+
+## <a id="checkimpl"></a> Checking an implementation
+![implementation.check](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.implementation.check)
+#### Service: [openml.implementation.check](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_check) 
+
