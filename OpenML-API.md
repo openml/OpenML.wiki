@@ -1,5 +1,6 @@
 # Overview
-* [[#top]]
+* "Get X":#getX
+
 
 
 ## Getting a task
@@ -53,7 +54,7 @@ Minimal example:
 
 ***
 
-## Get X
+## <a href="getX"></a>Get X
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
 Bla
