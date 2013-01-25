@@ -1,5 +1,5 @@
-
-***
+# Overview
+* [[#Getting a task]]
 
 
 ## Getting a task
@@ -50,6 +50,8 @@ Minimal example:
 	</oml:output>
 </oml:task>
 ```
+
+***
 
 ## Get X
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
