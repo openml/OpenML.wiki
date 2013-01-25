@@ -1,5 +1,7 @@
 # Overview
 * "Get X":#getX
+* "Missing ruby.h file":#ruby_h
+
 
 
 
@@ -54,7 +56,7 @@ Minimal example:
 
 ***
 
-## <a href="getX"></a>Get X
+## <a name="getX"></a>Get X
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
 Bla
