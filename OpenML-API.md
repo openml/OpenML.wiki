@@ -1,9 +1,9 @@
 # Overview
-* [Getting a task](#Getting a task)
-* [Get X](#abcd)
+* [Getting a task](#gettask)
+* [Get X](#getx)
 
 
-## Getting a task
+## <a id="gettask"></a> Getting a task
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
 A user has queried the OpenML Website for tasks, and now wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
@@ -53,8 +53,8 @@ Minimal example:
 ```
 
 ***
-<a id="abcd"></a>
-## Get X
+
+## <a id="getx"></a> Get X
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.tasks.search.png)
 
 Bla
