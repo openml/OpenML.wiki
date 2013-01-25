@@ -78,23 +78,23 @@ Minimal example:
 ***
 
 ## <a id="sharedata"></a> Sharing a dataset
-![data.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.upload)
+![data.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.upload.png)
 #### Service: [openml.data.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_upload) 
 
 ***
 
 ## <a id="shareimple"></a> Sharing an implementation
-![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.upload)
+![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.upload.png)
 #### Service: [openml.implementation.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_upload) 
 
 ***
 
 ## <a id="sharerun"></a> Sharing a run
-![run.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.run.upload)
+![run.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.run.upload.png)
 #### Service: [openml.run.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_run_upload) 
 
 ***
 
 ## <a id="checkimpl"></a> Checking an implementation
-![implementation.check](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.check)
+![implementation.check](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.check.png)
 #### Service: [openml.implementation.check](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_check) 
