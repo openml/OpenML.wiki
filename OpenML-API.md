@@ -78,8 +78,8 @@ Minimal example:
 ***
 
 ## <a id="sharedata"></a> Sharing a dataset
-![dataset.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.dataset.upload)
-#### Service: [openml.dataset.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_dataset_upload) 
+![data.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/api.data.upload)
+#### Service: [openml.data.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_upload) 
 
 ***
 
