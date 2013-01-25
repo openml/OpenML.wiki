@@ -1,5 +1,5 @@
 # Overview
-* [[Openml api#Getting a task]]
+* [[Openml api#Get X]]
 
 
 ## Getting a task
