@@ -62,7 +62,7 @@ Example:
 ## <a id="getdata"></a> Getting a dataset
 ![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.description.png)
 
-Tasks contain input datasets which need to be downloaded. Sending the data_set_id to the API returns an XML file which describes the dataset. It also contains a url from which the data can be downloaded directly.
+Tasks contain input datasets which need to be downloaded. Sending the data_set_id to the API returns an XML file which describes the dataset (or an error if the data_set_id is unknown). It also contains a url from which the data can be downloaded directly.
 
 #### Service: [openml.data.description](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_description)
 Returns a dataset description given a data_set_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.data.description&data_id=1)
