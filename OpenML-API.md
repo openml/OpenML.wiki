@@ -153,6 +153,9 @@ Minimal Example:
 </oml:data_set_description>
 ```
 
+#### Required file: [ARFF Data set]
+The file containing the dataset. This should be an ARFF file.
+
 ***
 
 ## <a id="shareimpl"></a> Sharing an implementation
@@ -173,6 +176,12 @@ Minimal Example:
 </oml:data_set_description>
 ```
 
+#### Required file: [source code file]
+A file containing the implementation source code. Will often be a ZIP file.
+
+#### Required file: [binary file]
+A file containing the implementation source code. Will often be a ZIP file.
+
 ***
 
 ## <a id="sharerun"></a> Sharing a run
@@ -183,7 +192,7 @@ The users wants to share a run of his implementation on a given machine learning
 Given an authentication token, an run description file and any result files required for the task, the service will store the results and return a response depending on the task type. An error is returned if the authentication token is invalid, or if the given task_id or implementation_id are unknown.
 
 #### Required file: [Run](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/run.xsd) 
-The implementation description file should at least contain the task_id and implementation_id, and optionally any parameter setting that are specific for this run. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/run.xsd) for details.
+The run description file should at least contain the task_id and implementation_id, and optionally any parameter setting that are specific for this run. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/run.xsd) for details.
 
 Minimal Example:
 ```xml
@@ -192,6 +201,33 @@ Minimal Example:
 	<oml:implementation_id>knime.user.myworkflow_1.2</oml:implementation_id>
 </oml:run>
 ```
+
+#### Required file: [result files]
+A file containing the output files required by the task type used. For supervised classification, this will be a table with predictions.
+
+Example:
+```xml
+@relation openml_task_123_predictions
+
+@ATTRIBUTE repeat INTEGER
+@ATTRIBUTE fold INTEGER
+@ATTRIBUTE rowid INTEGER
+@ATTRIBUTE prediction {setosa,versicolor,virgina}
+@ATTRIBUTE confidence.setosa NUMERIC
+@ATTRIBUTE confidence.versicolor NUMERIC 
+@ATTRIBUTE confidence.virgina NUMERIC
+
+@data
+1,1,1,"setosa",0.6,0.2,0.2
+1,1,2,"versicolor",0.2,0.6,0.2
+1,2,1,"setosa",0.6,0.2,0.2
+1,2,2,"virgina",0.1,0.1,0.8
+2,1,2,"setosa",0.6,0.2,0.2
+2,1,2,"setosa",0.6,0.2,0.2
+2,2,2,"setosa",0.6,0.2,0.2
+...
+```
+
 
 #### Returned file: [Response](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/response.xsd) 
 The response file returned implementation description file depending on the task type. For supervised classification, the API will also compute evaluation measures based on uploaded predictions, and return them as part of the response file. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/response.xsd) for details.
