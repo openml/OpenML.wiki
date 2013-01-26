@@ -62,10 +62,32 @@ Example:
 ## <a id="getdata"></a> Getting a dataset
 ![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.description.png)
 
-Tasks contain input datasets which need to be downloaded. Sending the data_set_id to the API returns an XML file which describes the dataset. It also contains a url from which the data can be downloaded.
+Tasks contain input datasets which need to be downloaded. Sending the data_set_id to the API returns an XML file which describes the dataset. It also contains a url from which the data can be downloaded directly.
 
 #### Service: [openml.data.description](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_description)
 Returns a dataset description given a data_set_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.data.description&data_id=1)
+
+#### Returned file: [Data set](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/dataset_get.xsd) 
+A dataset has a URL where it can be downloaded, as well as additional information on history, format and licence. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/dataset_get.xsd) for details.
+
+Example:
+```xml
+<oml:data_set_description xmlns:oml="http://open-ml.org/openml">
+    <oml:id>1</oml:id>
+    <oml:name>Iris</oml:name>
+    <oml:version>1.0</oml:version>
+    <oml:creator>R.A. Fisher</oml:creator>
+    <oml:contributor>Michael Marshall</oml:contributor>
+    <oml:collection_date>July, 1988</oml:collection_date>
+    <oml:upload_date>2013-01-25 12:10:04</oml:upload_date>
+    <oml:description>Iris Plants Database</oml:description>
+    <oml:language>English</oml:language>
+    <oml:format>ARFF</oml:format>
+    <oml:licence>UCI</oml:licence>
+    <oml:url>http://expdb.cs.kuleuven.be/expdb/data/uci/nominal/iris.arff</oml:url>
+    <oml:md5_checksum>b031a685d8d40136449d94365f9a8b81</oml:md5_checksum>
+</oml:data_set_description>
+```
 
 ***
 
