@@ -160,7 +160,7 @@ Minimal Example:
 The user wants to share a new implementation. Given additional information about the implementation, the workbench creates an XML file to describe the implementation, which is uploaded together with the implementation's source and/or binary files.
 
 #### Service: [openml.implementation.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_upload)
-Given an authentication token, an implementation description file and the file holding the implementation source and/or binary, the service will store the implementation and return an implementation_id. This id will be generated based on the implementation name and version, if given. An error is returned if the authentication token is invalid (e.g., expired).
+Given an authentication token, an implementation description file and the file holding the implementation source and/or binary, the service will store the implementation and return an implementation_id. This id will be generated based on the implementation name and version, if given. An error is returned if the authentication token is invalid (e.g., expired), or if a name/version combination has been given that is not unique
 
 #### Required file: [Implementation](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/implementation_upload.xsd) 
 The implementation description file should at least contain a name and description. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/implementation_upload.xsd) for details.
