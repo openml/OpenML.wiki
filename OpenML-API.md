@@ -93,11 +93,15 @@ Example:
 
 ## <a id="getimpl"></a> Getting an implementation
 ![implementation.get](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.get.png)
-The user wants the workbench to import a previously shared implementation. Sending the implementation_id to the API returns an XML file which describes the implementation (or an error if the implementation_id is unknown). It also contains a url from which the implementation (source, binary, or both) can be downloaded directly.
+The user wants the workbench to import a previously shared implementation. Sending the implementation_id to the API returns an XML file which describes the implementation (or an error if the implementation_id is unknown). It also contains a url from which the implementation can be downloaded directly.
 
 #### Service: [openml.implementation.get](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_get) 
 Returns an implementation description given an implementation_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.implementation.get&implementation_id=1)
 
+#### Returned file: [Implementation](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/implementation.xsd) 
+An implementation has a URL where it can be downloaded, either as source, binary or both, as well as additional information on history, dependencies and licence. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/implementation.xsd) for details.
+
+Example:
 ```xml
 <oml:implementation xmlns:oml="http://open-ml.org/openml">
 	<oml:id>weka.J48_1.2</oml:id>
