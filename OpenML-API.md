@@ -93,8 +93,31 @@ Example:
 
 ## <a id="getimpl"></a> Getting an implementation
 ![implementation.get](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.get.png)
-#### Service: [openml.implementation.get](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_get) 
+The user wants the workbench to import a previously shared implementation. Sending the implementation_id to the API returns an XML file which describes the implementation (or an error if the implementation_id is unknown). It also contains a url from which the implementation (source, binary, or both) can be downloaded directly.
 
+#### Service: [openml.implementation.get](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_get) 
+Returns an implementation description given an implementation_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.implementation.get&implementation_id=1)
+
+```xml
+<oml:implementation xmlns:oml="http://open-ml.org/openml">
+	<oml:id>weka.J48_1.2</oml:id>
+	<oml:name>weka.J48</oml:name>
+	<oml:version>1.2</oml:version>
+	<oml:creator>Eibe Frank</oml:creator>
+	<oml:licence>public domain</oml:licence>
+	<oml:language>English</oml:language>
+	<oml:description>Class for generating an unpruned or a pruned C4.5 decision tree.</oml:description>  
+	<oml:dependencies>WEKA 3.7</oml:dependencies>
+	<oml:bibliographical_reference>
+		<oml:citation>Ross Quinlan (1993). C4.5: Programs for Machine Learning, Morgan Kaufmann Publishers, San Mateo, CA.</oml:citation>
+		<oml:url>http://...</oml:url>
+	</oml:bibliographical_reference>
+	<oml:source_format>zip</oml:source_format>
+	<oml:binary_format>zip</oml:binary_format>
+	<oml:source_md5>9e107d9d372bb6826bd81d3542a419d6</oml:source_md5>
+	<oml:binary_md5>e4d909c290d0fb1ca068ffaddf22cbd0</oml:binary_md5>
+</oml:implementation>
+```xml
 ***
 
 ## <a id="auth"></a> Authenticate User
