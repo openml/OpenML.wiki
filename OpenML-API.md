@@ -155,7 +155,7 @@ Minimal Example:
 
 ***
 
-## <a id="shareimple"></a> Sharing an implementation
+## <a id="shareimpl"></a> Sharing an implementation
 ![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.upload.png)
 The user wants to share a new implementation. Given additional information about the implementation, the workbench creates an XML file to describe the implementation, which is uploaded together with the implementation's source and/or binary files.
 
