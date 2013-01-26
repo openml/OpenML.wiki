@@ -11,7 +11,7 @@
 ## <a id="gettask"></a> Getting a machine learning task
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.tasks.search.png)
 
-A user has queried the OpenML Website for tasks, and now wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
+The user wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
 
 #### Service: [openml.tasks.search](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_tasks_search) 
 Requires only the task_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.tasks.search&task_id=1)
