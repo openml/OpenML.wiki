@@ -127,7 +127,10 @@ Example:
 
 ## <a id="auth"></a> Authenticate User
 ![authenticate](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.authenticate.png)
+To upload data, the user first has to authenticate herself. The workbench sends the username and hashed password to the API, which will return an authentication session token, or an error if the login failed.
+
 #### Service: [openml.authenticate](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_authenticate) 
+Given a user name and hashed password, the service return an authentication session token, or an error if the login failed.
 
 ***
 
