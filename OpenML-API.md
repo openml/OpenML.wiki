@@ -14,12 +14,12 @@
 The user wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
 
 #### Service: [openml.tasks.search](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_tasks_search) 
-Requires only the task_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.tasks.search&task_id=1)
+Returns a task given a task_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.tasks.search&task_id=1)
 
 #### Returned file: [Task](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/task.xsd) 
 A task defines exactly what input data is given to, and what output data is expected from the implementation. See the [XSD Schema](https://raw.github.com/joaquinvanschoren/OpenML/master/XML/Schemas/task.xsd) for details.
 
-Minimal example:
+Example:
 ```xml
 <oml:task xmlns:oml="http://open-ml.org/openml">
 	<oml:task_id>1234</oml:task_id>
@@ -61,7 +61,11 @@ Minimal example:
 
 ## <a id="getdata"></a> Getting a dataset
 ![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.description.png)
-#### Service: [openml.data.description](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_description) 
+
+Tasks contain input datasets which need to be downloaded. Sending the data_set_id to the API returns an XML file which describes the dataset. It also contains a url from which the data can be downloaded.
+
+#### Service: [openml.data.description](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_description)
+Returns a dataset description given a data_set_id. [Try it!](http://expdb.cs.kuleuven.be/expdb/api/?f=openml.data.description&data_id=1)
 
 ***
 
