@@ -1,5 +1,5 @@
 # Overview
-Interaction with the API is expressed in this way:
+OpenML offers a RESTful API. Interaction with the API is expressed in this way:
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.general.png)
 Jump to the following scenario's:
 * [Getting a machine learning task](#gettask)
