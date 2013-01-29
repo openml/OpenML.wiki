@@ -1,4 +1,6 @@
 # Overview
+![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.general.png)
+
 * [Getting a machine learning task](#gettask)
 * [Getting a dataset](#getdata)
 * [Getting an implementation](#getimpl)
@@ -9,7 +11,7 @@
 * [Checking an implementation](#checkimpl)
 
 ## <a id="gettask"></a> Getting a machine learning task
-![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.tasks.search.png)
+![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.tasks.search.png)
 
 The user wants the workbench to load a specific task. A task_id is sent to the API, which will return a task file, or an error if the task is unknown.
 
@@ -58,7 +60,7 @@ Example:
 ```
 
 ### Getting train-test splits
-![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.tasks.splits.png)
+![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.tasks.splits.png)
 
 Some tasks define explicit train-test splits, so that results from different users can be compared. These splits are given in an ARFF file which can be directly downloaded using the data_splits_url given in the task description.
 
@@ -83,7 +85,7 @@ TRAIN,104,9,1
 ***
 
 ## <a id="getdata"></a> Getting a dataset
-![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.description.png)
+![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.data.description.png)
 
 Tasks contain input datasets which need to be downloaded. Sending the data_set_id to the API returns an XML file which describes the dataset (or an error if the data_set_id is unknown). It also contains a url from which the data can be downloaded directly.
 
@@ -115,7 +117,7 @@ Example:
 ***
 
 ## <a id="getimpl"></a> Getting an implementation
-![implementation.get](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.get.png)
+![implementation.get](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.implementation.get.png)
 The user wants the workbench to import a previously shared implementation. Sending the implementation_id to the API returns an XML file which describes the implementation (or an error if the implementation_id is unknown). It also contains a url from which the implementation can be downloaded directly.
 
 #### Service: [openml.implementation.get](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_get) 
@@ -149,7 +151,7 @@ Example:
 ***
 
 ## <a id="auth"></a> Authenticate User
-![authenticate](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.authenticate.png)
+![authenticate](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.authenticate.png)
 To upload data, the user first has to authenticate herself. The workbench sends the username and hashed password to the API, which will return an authentication session token, or an error if the login failed.
 
 #### Service: [openml.authenticate](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_authenticate) 
@@ -158,7 +160,7 @@ Given a user name and hashed password, the service return an authentication sess
 ***
 
 ## <a id="sharedata"></a> Sharing a dataset
-![data.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.data.upload.png)
+![data.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.data.upload.png)
 The user wants to share a new dataset. Given additional information about the dataset, the workbench creates an XML file to describe the dataset, which is uploaded together with the dataset file itself.
 
 #### Service: [openml.data.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_data_upload) 
@@ -182,7 +184,7 @@ The file containing the dataset. This should be an ARFF file.
 ***
 
 ## <a id="shareimpl"></a> Sharing an implementation
-![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.upload.png)
+![implementation.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.implementation.upload.png)
 The user wants to share a new implementation. Given additional information about the implementation, the workbench creates an XML file to describe the implementation, which is uploaded together with the implementation's source and/or binary files.
 
 #### Service: [openml.implementation.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_upload)
@@ -208,7 +210,7 @@ A file containing the implementation source code. Will often be a ZIP file.
 ***
 
 ## <a id="sharerun"></a> Sharing a run
-![run.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.run.upload.png)
+![run.upload](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.run.upload.png)
 The users wants to share a run of his implementation on a given machine learning task. The workbench creates an XML file to describe the run, which is uploaded together with any result files generated by the run. Optionally, parameter variations can be added to the run description.
 
 #### Service: [openml.run.upload](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_run_upload) 
@@ -264,7 +266,7 @@ Example:
 ***
 
 ## <a id="checkimpl"></a> Checking an implementation
-![implementation.check](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.implementation.check.png)
+![implementation.check](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.implementation.check.png)
 The workbench wants to check whether an implementation with the given id is already registered.
 
 #### Service: [openml.implementation.check](http://expdb.cs.kuleuven.be/expdb/api/index.php#openml_implementation_check) 
