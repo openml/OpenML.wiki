@@ -57,6 +57,29 @@ Example:
 </oml:task>
 ```
 
+### Getting train-test splits
+![data.description](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/expml.tasks.splits.png)
+
+Some tasks define explicit train-test splits, so that results from different users can be compared. These splits are given in an ARFF file which can be directly downloaded using the data_splits_url given in the task description.
+
+Example: For a repeated n-fold cross-validation procedure, the data splits file will state, for each of the n folds and m repeats, whether a certain row_id is in the train or test set:
+```xml
+@RELATION Iris_splits
+
+@ATTRIBUTE type {TRAIN,TEST}
+@ATTRIBUTE rowid STRING
+@ATTRIBUTE fold INTEGER
+@ATTRIBUTE repeat INTEGER
+
+@DATA
+TRAIN,140,9,1
+TRAIN,123,9,1
+TRAIN,110,9,1
+TRAIN,137,9,1
+TRAIN,104,9,1
+...
+```
+
 ***
 
 ## <a id="getdata"></a> Getting a dataset
