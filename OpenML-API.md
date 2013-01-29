@@ -1,6 +1,7 @@
 # Overview
+Interaction with the API is expressed in this way:
 ![task.search](https://raw.github.com/joaquinvanschoren/OpenML/master/Documentation/openml.general.png)
-Actions:
+Jump to the following scenario's:
 * [Getting a machine learning task](#gettask)
 * [Getting a dataset](#getdata)
 * [Getting an implementation](#getimpl)
