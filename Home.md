@@ -3,6 +3,8 @@ The major conclusions of last week's discussions are summarized on the [[Require
 
 Ideas for future work: [[Feature requests]]
 
+Queries to support: [[Query Brainstorm]]
+
 ### Instant Messaging
 Please add your accounts to this list: [[IM accounts]]
 
