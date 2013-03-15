@@ -12,15 +12,23 @@ OpenML extention for RapidMiner introduces new operators in RapidMiner which ena
 
 
 ## ScreenShots
+
+### Process Setup
+
 ![OpenMLClassficationTaskInRapidMiner](https://raw.github.com/joaquinvanschoren/OpenML/master/RapidMiner/ClassficiationTask.png)
 
 ![Process]
 (https://raw.github.com/joaquinvanschoren/OpenML/master/RapidMiner/Process.png)
 
+### Parameter view
+
 ![Read OpenML Task parameter view]
 (https://raw.github.com/joaquinvanschoren/OpenML/master/RapidMiner/ReadOpenMLTaskParameter.png)
 
+### Results
 ![Results for OpenML Classification Task]
 (https://raw.github.com/joaquinvanschoren/OpenML/master/RapidMiner/Results.png)
+
+### Preference
 
 ![Preference](https://raw.github.com/joaquinvanschoren/OpenML/master/RapidMiner/preference.png)
