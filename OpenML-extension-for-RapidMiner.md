@@ -1,0 +1,17 @@
+OpenML extention for RapidMiner introduces new operators in RapidMiner which enable the users to fetch, execute OpenML Tasks.
+
+## Read OpenML Task
+ This operator takes taskId as a parameter and fetches the data for a OpenML task locally. This operator can be used as a building block for any OpenML task/
+
+## X-Config-prediction
+  This operator takes the data fetched the "Read OpenML Task" Operator and executes a OpenML Prediction task on the data and produces the results that could be uploaded to the OpenML Server.
+
+## TO BE DONE
+### OpenML Results Uploader
+### OpenML Clustering task executor
+
+
+## ScreenShots
+![OpenMLClassficationTaskInRapidMiner](https://raw.github.com/joaquinvanschoren/OpenML/master/RapidMiner/ClassficiationTask.png)
+
+![Preference](https://raw.github.com/joaquinvanschoren/OpenML/master/RapidMiner/preference.png)
