@@ -15,6 +15,6 @@ Please add your accounts to this list: [[IM accounts]]
 
 [[KNIME extension]]
 
-[[RapidMiner extension]]
+[[OpenML extension for RapidMiner]]
 
 [[R extension]]
