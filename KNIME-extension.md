@@ -1,4 +1,4 @@
-# Quick installation guide
+## Quick installation guide
 1. Clone repository with `git clone https://github.com/joaquinvanschoren/OpenML.git`
 2. Download the [KNIME SDK](http://knime.org/downloads/overview) (at the buttom)
 3. Unzip and start `eclipse`
