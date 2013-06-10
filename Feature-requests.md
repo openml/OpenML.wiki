@@ -1,3 +1,5 @@
+* Sort search results by the number of runs of each implementation/dataset
+
 * Allow to upload models (next to predictions)
 
 * Allow some (?) users to define new evaluations measures
