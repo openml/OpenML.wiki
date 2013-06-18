@@ -26,3 +26,5 @@ http://weka.wikispaces.com/XRFF
 
 * Support for graph data, e.g. gspan. Integration with PubChem would be very useful.
 
+* Allow users to set a 'study' or 'project'. All results will then be linked to that project.
+
