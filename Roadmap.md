@@ -1,18 +1,3 @@
-# Requirements for the OpenML Database and API
-
-## Scope
-OpenML is a platform that allows machine learning researchers and practitioners to share their workflows and programs (in short, **implementations**(?)) with the community, as well as the results of **runs** of those implementations, in such a way that these results can easily be reproduced and verified by others. 
-
-Implementations are shared by uploading two files. The first is a simple archive (e.g. a ZIP archive), containing source code or formal workflow descriptions. This should allow others to rerun the implementation. The second is an associated meta-data file. This contains author and versioning information, as well as textual descriptions of what the implementation does, and optionally descriptions of any subcomponents (e.g. workflow components) or parameter settings. 
-
-Sharing runs works in a controlled fashion. Users can define **tasks** through a template (or simply download existing tasks). A task defines all input data, parameter settings and expected output data. A run should read this task and return the output data. For certain task types, we provide additional support by storing the results in an organised way so that they can be queried.
-
-For instance, for predictive classification, exact train- and test sets are given as input data and predictions are expected as output data. In addition to storing these predictions, we also calculate evaluation measures on them which are stored for future querying.
-
-OpenML thus allows people to set tasks, and challenge others to find novel/better ways of addressing that task. The goal here is to engender collaboration and open research. It should also be possible for people to comment on the work of others (peer review). 
-
-It will be possible for users to query for implementations (using keywords), retrieve all workflows that ran on the same tasks and their results, and (for some task types) compare the results of those runs.
-
 ### Data scope
 **Current**
 * plain tables (ARFF)
@@ -20,8 +5,10 @@ It will be possible for users to query for implementations (using keywords), ret
     * specify the ID (not supported by Arff)
     * NAs encoding, Dates, Sparse mode (supported by Arff)
 
-**Future**
+**Under development**
 * time series data
+
+**Future**
 * graph structured data
 * document collections
 * images
@@ -34,9 +21,12 @@ It will be possible for users to query for implementations (using keywords), ret
 * Regression
 * Classification (Multiclass / Multi-Label)
 
-**Later:**
-* Time Series classification
+**Under development**
+* Learning curve analysis
+* Time Series Classification
 * Time Series Regression
+
+**Later:**
 * Times Series Forecasting
 * Clustering
 * Recommendation
@@ -46,10 +36,6 @@ It will be possible for users to query for implementations (using keywords), ret
 * Semi-Supervised
 * Text Mining
 
-
-## Overview
-![OpenML services](http://expdb.cs.kuleuven.be/expdb/OpenMLservices.png)
-
 ### Client-side actions
 Two-stage download
 * Search/download tasks (for now, through GUI on website which returns ids)
@@ -58,10 +44,6 @@ Two-stage download
 Two-stage upload:
 * Register workflow description if new
 * Upload Run: Predictions + WorkflowID + WFsettings + TaskID
-
-### Server-side services to be implemented
-Overview available on: http://expdb.cs.kuleuven.be/expdb/apidocs.php
-Documented services are implemented, others still under development...
 
 ### Operations on web-site
 * **Register new dataset**: User fills in form with meta-data and uploads file. Website stores it and returns id/url.
