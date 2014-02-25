@@ -1,20 +1,7 @@
-### Overview
-The major conclusions of last week's discussions are summarized on the [[Requirements]] page.
-
+### General
+[[Roadmap]] as agreed after the Harvest meetings.
 Ideas for future work: [[Feature requests]]
-
 Queries to support: [[Query Brainstorm]]
 
-### Instant Messaging
-Please add your accounts to this list: [[IM accounts]]
-
-### OpenML components
-[[OpenML API]]
-
-[[WEKA extension]]
-
-[[KNIME extension]]
-
-[[OpenML extension for RapidMiner]]
-
-[[R extension]]
+### OpenML plugins
+Some details on the plugins under development. This information may be outdated: please check the website (openml.org) first; [[OpenML API]], [[WEKA extension]], [[KNIME extension]], [[RapidMiner extension]], [[R extension]]
