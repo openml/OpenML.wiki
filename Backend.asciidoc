@@ -1,0 +1,1 @@
+The high-level architecture of the website, including the controllers for different parts of the website (REST API, html, ...) and connections to the database.
