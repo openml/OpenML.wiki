@@ -1,6 +1,8 @@
 ### General
 [[Roadmap]] as agreed after the Harvest meetings.
+
 Ideas for future work: [[Feature requests]]
+
 Queries to support: [[Query Brainstorm]]
 
 ### OpenML plugins
