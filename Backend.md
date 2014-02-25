@@ -2,8 +2,8 @@ The high-level architecture of the website, including the controllers for differ
 
 ## PHP Controllers
 The PHP backend is written using CodeIgniter. This creates a folder structure under the 'openml_OS' folder which separates most of the backend code. The most important folders are:
-* config: database connection, url routing, ...
-* controllers: directs web traffic, makes sure the right data is loaded in PHP
-* helpers: PHP helper functions
-* models: data models, which load info from the database tables
-* views: frontend elements
+- config: database connection, url routing, ...
+- controllers: directs web traffic, makes sure the right data is loaded in PHP
+- helpers: PHP helper functions
+- models: data models, which load info from the database tables
+- views: frontend elements
