@@ -4,7 +4,7 @@ URL to Page Mapping
 Most pages in OpenML are represented by a folder in
 <root_directory>/openml_OS/views/pages/frontend
 The contents of this folder will be parsed in the template
-`frontend_main.php` template, as described in [[frontend]]. In
+`frontend_main.php` template, as described in [[backend]]. In
 this section we explain the way an URL is mapped to a certain OpenML
 page.
 
