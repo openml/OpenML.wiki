@@ -1,4 +1,4 @@
-## Requirements
+### Requirements
 You'll need to have the following software running:
 * Apache Webserver, (with the rewrite module enabled. Is installed by default,
 not enabled.)
