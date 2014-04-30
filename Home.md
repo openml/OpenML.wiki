@@ -11,7 +11,7 @@ To make development easier, OpenML has been subdivided into several subprojects 
 ### Local installation of OpenML
 Developers who are working on new features may need a [[Local Installation]] for testing purposes. 
 
-### Documentation for extending the web services
+### Understanding and extending the web services
 The website is built using a PHP/Java backend and a PHP/javascript frontend. 
 
 An overview:
