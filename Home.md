@@ -1,12 +1,15 @@
-### General
-[[Roadmap]] as agreed after the Harvest meetings.
+### OpenML Components
+To make development easier, OpenML has been subdivided into several subprojects:
+* Website: Website itself and API services: https://github.com/openml/website
 
-Ideas for future work: [[Feature requests]]
+Plugins:
+* Java: General Java interface with the OpenML API: https://github.com/openml/java
+* Java: General Java interface with the OpenML API: https://github.com/openml/java
 
-Queries to support: [[Query Brainstorm]]
+* Java: General Java interface with the OpenML API: https://github.com/openml/java
 
-### OpenML plugins
-Some details on the plugins under development. This information may be outdated: please check the website (openml.org) first; [[OpenML API]], [[WEKA extension]], [[KNIME extension]], [[RapidMiner extension]], [[R extension]]
+
+
 
 ### Local installation of OpenML
 Developers who are working on new features may need a [[Local Installation]] for testing purposes. 
@@ -19,3 +22,12 @@ An overview:
 * [[Helper functions]]: Mostly written in Java, these functions build search indexes, compute dataset characteristics, generate tasks and evaluate the results of certain tasks.
 * [[URL Mapping]] A guide to the basics how a URL maps to internal files. 
 * [[Frontend]]: Architecture and libraries involved in generating the frontend functions.
+
+### General topics
+These are kept for historical purposes. Please use the issue tracker to provide new suggestions.
+
+[[Roadmap]] as agreed after the Harvest meetings.
+
+Ideas for future work: [[Feature requests]]
+
+Queries to support: [[Query Brainstorm]]
