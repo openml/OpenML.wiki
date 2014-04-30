@@ -23,8 +23,6 @@ An overview:
 ### General topics
 These are kept for historical purposes. Please use the issue tracker to provide new suggestions.
 
-[[Roadmap]] as agreed after the Harvest meetings.
-
-Ideas for future work: [[Feature requests]]
-
-Queries to support: [[Query Brainstorm]]
+* [[Roadmap]] as agreed after the Harvest meetings.
+* Ideas for future work: [[Feature requests]]
+* Queries to support: [[Query Brainstorm]]
