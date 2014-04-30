@@ -9,7 +9,7 @@ Queries to support: [[Query Brainstorm]]
 Some details on the plugins under development. This information may be outdated: please check the website (openml.org) first; [[OpenML API]], [[WEKA extension]], [[KNIME extension]], [[RapidMiner extension]], [[R extension]]
 
 ### Local installation of OpenML
-Typically, you never need to set up your own OpenML instance. Developers who are working on new features, however, may need a [Local Installation]] for testing purposes.
+Developers who are working on new features may need a [[Local Installation]] for testing purposes. 
 
 ### Documentation for extending the web services
 The website is built using a PHP/Java backend and a PHP/javascript frontend. 
