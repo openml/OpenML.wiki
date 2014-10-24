@@ -8,6 +8,10 @@ To make development easier, OpenML has been subdivided into several subprojects 
 * RapidMiner plugin: https://github.com/openml/rapidminer
 * KNIME plugin: https://github.com/openml/knime
 
+### Suggestions for further integrations
+Databases:
+* http://www.keel.es/
+
 ### Local installation of OpenML
 Developers who are working on new features may need a [[Local Installation]] for testing purposes. 
 
