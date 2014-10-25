@@ -9,8 +9,8 @@ To make development easier, OpenML has been subdivided into several subprojects 
 * KNIME plugin: https://github.com/openml/knime
 
 ### Suggestions for further integrations
-Databases:
-* http://www.keel.es/
+* We need more data. Other people made efforts for hosting and selecting ML data already. 
+[[Data-Repositories]] lists them. List must be extended and we need to check how much we already have integrated.
 
 ### Local installation of OpenML
 Developers who are working on new features may need a [[Local Installation]] for testing purposes. 
