@@ -6,6 +6,10 @@ This page lists them.
   
   https://archive.ics.uci.edu/ml/index.html
 
+* MLData
+
+  http://mldata.org/
+
 * Benchmark Data Sets for Highly Imbalanced Binary Classification
   
   http://www.cs.gsu.edu/~zding/research/imbalance-data/x19data.txt
@@ -18,4 +22,14 @@ This page lists them.
   
   http://sci2s.ugr.es/keel/datasets.php
 
+* LIBSVM
 
+  http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/
+
+* NIPS Feature Selection Challenge Data
+
+  http://www.nipsfsc.ecs.soton.ac.uk/datasets/
+
+* AutoWeka Data
+
+  http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
