@@ -37,3 +37,7 @@ This page lists them.
 * More Feature Selection
 
   http://featureselection.asu.edu/datasets.php
+
+* BigML's list of 1000+ data sources
+
+  http://blog.bigml.com/2013/02/28/data-data-data-thousands-of-public-data-sources/
