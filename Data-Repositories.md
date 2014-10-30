@@ -45,3 +45,7 @@ This page lists them.
 * Massive list from Data Science Central.
 
   http://www.datasciencecentral.com/profiles/blogs/data-sources-for-cool-data-science-projects 
+
+* R datasets package:
+ 
+  http://stat.ethz.ch/R-manual/R-patched/library/datasets/html/00Index.html
