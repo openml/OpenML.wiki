@@ -49,3 +49,7 @@ This page lists them.
 * R datasets package:
  
   http://stat.ethz.ch/R-manual/R-patched/library/datasets/html/00Index.html
+
+* UTwente Activity recognition datasets:
+
+  http://ps.ewi.utwente.nl/Datasets.php
