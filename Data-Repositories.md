@@ -53,3 +53,7 @@ This page lists them.
 * UTwente Activity recognition datasets:
 
   http://ps.ewi.utwente.nl/Datasets.php
+
+* Quandl
+
+  https://www.quandl.com
