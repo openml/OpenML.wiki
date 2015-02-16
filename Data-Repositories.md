@@ -46,9 +46,10 @@ This page lists them.
 
   http://www.datasciencecentral.com/profiles/blogs/data-sources-for-cool-data-science-projects 
 
-* R datasets package:
+* R packages:
  
-  http://stat.ethz.ch/R-manual/R-patched/library/datasets/html/00Index.html
+  * http://stat.ethz.ch/R-manual/R-patched/library/datasets/html/00Index.html
+  * mlbench
 
 * UTwente Activity recognition datasets:
 
