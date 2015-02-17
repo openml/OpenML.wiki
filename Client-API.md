@@ -27,15 +27,19 @@ Caching should be implemented for
   * datasets
   * tasks
   * splits
+  * predictions
 
 and further entities might follow in the future. The cache directory `$cache` should be specified by the user when invoking the API. The structure in the cache directory should be as following:
 
   * One directory for the following entities:
     * `$cache/datasets`
     * `$cache/tasks`
-  * For every dataset there is an extra directory for which the name is the dataset id, e.g. `$cache/datasets/2` for the dataset anneal.ORIG
+    * `$cache/runs`
+  * For every dataset there is an extra directory for which the name is the dataset ID, e.g. `$cache/datasets/2` for the dataset anneal.ORIG
     * The dataset should be called `dataset.arff`
     * Every other file should be named by the API call which was used to obtain it. The XML returned by invoking `openml.data.qualities` should therefore be called qualities.xml.
-  * For every task there is an extra directory for which the name is the task id, e.g. `$cache/tasks/1`
+  * For every task there is an extra directory for which the name is the task ID, e.g. `$cache/tasks/1`
     * The task file should be called `task.xml`.
     * The splits accompanying a task are stored in a file `datasplits.arff`.
+  * For every run there is an extra directory for which the name is the run ID, e.g. `$cache/run/1`
+    * The predictions should be called `predictions.arff`.
