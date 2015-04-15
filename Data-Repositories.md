@@ -58,3 +58,7 @@ This page lists them.
 * Quandl
 
   https://www.quandl.com
+
+* KDNuggets list of data sets:
+
+  http://www.kdnuggets.com/2015/04/awesome-public-datasets-github.html
