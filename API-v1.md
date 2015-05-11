@@ -17,7 +17,7 @@ Old                         | Method | New
 --------------------------- | ------ | ---------- 
 openml.authenticate         | _      | Removed. User requests API key
 openml.authenticate.check   | _      | Removed
-openml.data                 | GET    | /data/list
+openml.data                 | GET    | /data/list(/active)
                             | GET    | /data/list/tag/{tag} 
 openml.data.description		| GET    | /data/{data_id}
 openml.data.get			| GET    | /data/{data_id}
@@ -31,7 +31,7 @@ openml.data.qualities.list	| GET    | /data/qualities/list
 openml.data.qualities.upload	| POST   | /data/qualities/<data_id,description_file>
 openml.data.tag			| POST   | /data/tag/<data_id,tag>
 openml.data.untag		| POST   | /data/untag/<data_id,tag>
-openml.tasks			| GET    | /task/list
+openml.tasks			| GET    | /task/list(/active)
 -				| GET    | /task/list/tag/{tag}
 openml.task.get			| GET    | /task/{task_id}
 openml.task.search		| GET    | /task/{task_id}
