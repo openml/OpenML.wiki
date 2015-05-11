@@ -11,7 +11,7 @@ Also note that previously, all parameters were attributes. In the new API, we'll
 * all DELETE functions: id parameter in path
 * api_key is passed as REST 'Attribute' header parameter
 
-openml.authenticate ==     	Removed. User requests API key
+openml.authenticate      	Removed. User requests API key
 openml.authenticate.check	Removed	
 openml.data			GET    /data/list
 				GET    /data/list/tag/{tag}
