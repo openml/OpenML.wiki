@@ -12,10 +12,10 @@ Also note that previously, all parameters were attributes. In the new API, we'll
 * api_key is passed as REST 'Attribute' header parameter
 
 Mapping:
-* openml.authenticate      	Removed. User requests API key
-* openml.authenticate.check	Removed	
-* openml.data			GET    /data/list
-				GET    /data/list/tag/{tag}
+| openml.authenticate         | | Removed. User requests API key |
+| openml.authenticate.check   | | Removed	|
+| openml.data                 | GET |   /data/list |
+				GET    /data/list/tag/{tag} |
 * openml.data.description		GET    /data/{data_id}
 * openml.data.get			GET    /data/{data_id}
 * openml.data.delete		DELETE /data/{data_id}
