@@ -1,5 +1,5 @@
 The API will be simplified and modernized.
-The old API endpoint will keep running (for now) at: www.openml/org/api/
+The old API endpoint will keep running (for now) at: www.openml.org/api/
 A new endpoint will be made available at: api.openml.org/v1/xml/
 
 Below is an overview of how functions will be named on the new endpoint, 
