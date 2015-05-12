@@ -21,4 +21,7 @@ OpenML is written in PHP, and can be 'installed' by copying all files in the 'ww
 After that, you need to provide your local paths and database accounts and passwords using the config file in:
 'APACHE_WWW_DIR'/openml_OS/config/BASE_CONFIG.php. 
 
-If everything is configured correctly, OpenML should now be running. 
+If everything is configured correctly, OpenML should now be running.
+
+### Search Indices
+If you want to run your own (separate) OpenML instance, and store your own data, you'll also want to build your own search indices to show all data on the website. The OpenML website is based on the ELK stack. To install it, follow the instructions here: http://knowm.org/how-to-set-up-the-elk-stack-elasticsearch-logstash-and-kibana/ 
