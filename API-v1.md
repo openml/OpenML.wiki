@@ -43,11 +43,11 @@ openml.task_type		| GET    | /tasktype/list
 openml.task_type.get		| GET    | /tasktype/{task_id}
 openml.task_type.search		| GET    | /tasktype/{task_id}
 openml.flow.licences		| - | Removed
-openml.flow.upload		| POST   | /flow/<description, data_file>
 openml.flow.tag			| POST   | /flow/tag/<flow_id,tag>
 openml.flow.untag		| POST   | /flow/untag/<flow_id,tag>
 openml.flow.delete		| DELETE | /flow/{flow_id}
 openml.flow.get			| GET    | /flow/{flow_id}
+openml.implementation.upload	| POST   | /flow/<description, data_file>
 openml.implementation.exists	| GET    | /flow/exists/{name,ext_version}
 openml.implementation.owned	| GET    | /flow/owned
 openml.runs			| GET    | /run/list/<setup_id, task_id, flow_id>
