@@ -64,6 +64,6 @@ openml.setup.tag		| POST   | /setup/tag/<run_id,tag>
 openml.setup.untag		| POST   | /setup/untag/<run_id,tag>
 openml.estimationprocedure.get 	| GET  | /estimationprocedure/{proc_id}
 openml.estimationprocedures 	| GET  | /estimationprocedure/list
-openml.evaluationmeasures	| GET  | /evaluationmeasures/list
+openml.evaluationmeasures	| GET  | /evaluationmeasure/list
 openml.file.upload		| POST | /file/<data_file>	
 openml.job.get			| POST | /job/request/<workbench,task_type_id,public>
