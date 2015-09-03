@@ -31,7 +31,7 @@ openml.data.qualities.list	| GET    | /data/qualities/list
 openml.data.qualities.upload	| POST   | /data/qualities/<data_id,description_file>
 openml.data.tag			| POST   | /data/tag/<data_id,tag>
 openml.data.untag		| POST   | /data/untag/<data_id,tag>
-openml.tasks			| GET    | /task/list(/active)
+openml.tasks			| GET    | /task/list(/task_type_id)
 -				| GET    | /task/list/tag/{tag}
 openml.task.get			| GET    | /task/{task_id}
 openml.task.search		| GET    | /task/{task_id}
