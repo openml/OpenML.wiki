@@ -9,9 +9,15 @@ Also note that previously, all parameters were attributes. In the new API, we'll
 * all GET functions: id parameter in path (taken from URL)
 * all POST functions: parameter as attributes (as usual)
 * all DELETE functions: id parameter in path
-* api_key is passed as REST 'Attribute' header parameter
 
-Mapping:
+### Authentication
+* Username/password authorization will be discontinued. API keys will be used instead.  
+* api_key is passed as REST header parameter
+* For demo and testing purposes, a read-only account (and key) can be created. They act like normal accounts, but won't write any data on the server. A special error message will be returned stating whether the request was successful (even though nothing will be written). To request a read-only account, create a normal account and email us to change it to read-only status.
+
+
+
+### Mapping
 
 Old                         | Method | New 
 --------------------------- | ------ | ---------- 
