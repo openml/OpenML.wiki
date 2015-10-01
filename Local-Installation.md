@@ -3,7 +3,7 @@ You'll need to have the following software running:
 * Apache Webserver, (with the rewrite module enabled. Is installed by default,
 not enabled.)
 * MySQL Server.
-* PHP (comes also with Apache)
+* PHP 5.5 or higher (comes also with Apache)
 Or just a XAMP (Mac), LAMP (Linux) or WAMP (Windows) package, which conveniently contains all these applications.
 
 ### Databases
