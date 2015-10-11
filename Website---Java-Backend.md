@@ -4,4 +4,12 @@ All members of the OpenML development team have access to two repositories, i.e.
 The OpenML repository contains various extensions to OpenML. 
 
 ## Webapplication
-The webapplication is written in Java, and heavily relies on various parts of the Weka API, such as the ARFF parser and Evaluation engine. 
+The webapplication is written in Java, and heavily relies on various parts of the Weka API, such as the ARFF parser and Evaluation engine. It is invoked from the PHP code by means of a CLI interface. Typically, a call looks like this:
+`java -jar webapplication.jar -f evaluate_run -r 500`
+Which in this case executes the webapplication jar, invokes the function "evaluate run" and gives it parameter run id 500. In this case, the response is a call to the OpenML API uploading evaluation results to the OpenML database. Note that in this case the PHP website invokes the Java webapplication, which makes a call to the PHP website again, albeit another endpoint. 
+
+The webapplication does not have direct writing rights into the database. All communication to the database goes by means of the [OpenML Connector](http://search.maven.org/#search|ga|1|g%3A%22org.openml%22), which communicates with the OpenML API. As a consequence, the webapplication could run on any system, i.e., there is no formal need for the webapplication to be on the same server as the website code. This is important, since this created modularity, and not all servers provide a command line interface to PHP scripts.
+
+Another example is the following:
+
+
