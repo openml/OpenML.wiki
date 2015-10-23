@@ -62,3 +62,9 @@ This page lists them.
 * KDNuggets list of data sets:
 
   http://www.kdnuggets.com/2015/04/awesome-public-datasets-github.html
+
+* Microarray data:  
+
+  http://genomics-pubs.princeton.edu/oncology/
+  http://svitsrv25.epfl.ch/R-doc/library/multtest/html/golub.html
+  
