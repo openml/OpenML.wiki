@@ -7,11 +7,9 @@ not enabled.)
 Or just a XAMP (Mac), LAMP (Linux) or WAMP (Windows) package, which conveniently contains all these applications.
 
 ### Databases
-Next, OpenML runs on two databases, a public database with all experiment information, and a private database, with information like user accounts etc. The public database can be downloaded from this URL: http://www.openml.org/developers, and imported on your server. 
+Next, OpenML runs on two databases, a public database with all experiment information, and a private database, with information like user accounts etc. The latest version of both databases can be downloaded here: http://www.openml.org/guide#!devels
 
-The private database can be downloaded from: http://www.openml.org/downloads/openml.sql.gz. Obviously, this does not include any user account info.
-
-NOTE: Developers are advised to use the development version of the databases instead, see: http://openml.liacs.nl/developers. Only these will include the latest changes needed for the latest website updates.
+Obviously, the private database does not include any actual user account info.
 
 ### Backend
 The source code is available in the 'website' repository: https://github.com/openml/website
