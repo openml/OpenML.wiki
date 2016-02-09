@@ -67,4 +67,8 @@ This page lists them.
 
   http://genomics-pubs.princeton.edu/oncology/
   http://svitsrv25.epfl.ch/R-doc/library/multtest/html/golub.html
+
+* Huge collection of links to data sources:
+
+  https://github.com/caesar0301/awesome-public-datasets
   
