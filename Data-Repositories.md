@@ -63,12 +63,11 @@ This page lists them.
 
   http://www.kdnuggets.com/2015/04/awesome-public-datasets-github.html
 
+  https://github.com/caesar0301/awesome-public-datasets
+
 * Microarray data:  
 
   http://genomics-pubs.princeton.edu/oncology/
   http://svitsrv25.epfl.ch/R-doc/library/multtest/html/golub.html
 
-* Huge collection of links to data sources:
-
-  https://github.com/caesar0301/awesome-public-datasets
   
