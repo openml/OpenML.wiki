@@ -4,15 +4,19 @@ This page defines a minimal standard to adhere in programming APIs.
 
 The configuration file resides in a directory `.openml` in the home directory of the user and is called config. It consists of `key = value` pairs which are seperated by newlines. The following keys are defined:
 
-  * username
-  * password
-  * server
+  * apikey:
+    * required to access the server
+  * server:
+    * default: `http://www.openml.org`
   * verbosity:
     * 0: normal output
     * 1: info output
     * 2: debug output
   * cachedir:
-    * if not given, will default to `$HOME/.openml/cache`
+    * if not given, will default to `file.path(tempdir(), "cache")`.
+  * arff.reader:
+    * `RWeka`: This is the standard Java parser used in Weka.
+    * `farff`: The [farff package](http://www.github.com/mlr-org/farff) lives below the ml
 
 ## Caching ##
 
