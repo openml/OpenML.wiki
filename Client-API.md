@@ -16,7 +16,7 @@ The configuration file resides in a directory `.openml` in the home directory of
     * if not given, will default to `file.path(tempdir(), "cache")`.
   * arff.reader:
     * `RWeka`: This is the standard Java parser used in Weka.
-    * `farff`: The [farff package](http://www.github.com/mlr-org/farff) lives below the ml
+    * `farff`: The [farff package](http://www.github.com/mlr-org/farff) lives below the mlr-org and is a newer, faster parser without Java.
 
 ## Caching ##
 
