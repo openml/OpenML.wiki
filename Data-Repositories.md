@@ -72,11 +72,11 @@ This page lists them.
 
 * Medical data:
 
-  http://www.healthdata.gov/
-  http://homepages.inf.ed.ac.uk/rbf/IAPR/researchers/PPRPAGES/pprdat.htm
-  http://hcup-us.ahrq.gov/
-  https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/Physician-and-Other-Supplier.html
-  https://nsduhweb.rti.org/respweb/homepage.cfm
-  http://orwh.od.nih.gov/resources/policyreports/womenofcolor.asp
+  http://www.healthdata.gov/  
+  http://homepages.inf.ed.ac.uk/rbf/IAPR/researchers/PPRPAGES/pprdat.htm  
+  http://hcup-us.ahrq.gov/  
+  https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/Physician-and-Other-Supplier.html  
+  https://nsduhweb.rti.org/respweb/homepage.cfm  
+  http://orwh.od.nih.gov/resources/policyreports/womenofcolor.asp  
 
   
