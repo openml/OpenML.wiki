@@ -70,4 +70,13 @@ This page lists them.
   http://genomics-pubs.princeton.edu/oncology/
   http://svitsrv25.epfl.ch/R-doc/library/multtest/html/golub.html
 
+* Medical data:
+
+  http://www.healthdata.gov/
+  http://homepages.inf.ed.ac.uk/rbf/IAPR/researchers/PPRPAGES/pprdat.htm
+  http://hcup-us.ahrq.gov/
+  https://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/Physician-and-Other-Supplier.html
+  https://nsduhweb.rti.org/respweb/homepage.cfm
+  http://orwh.od.nih.gov/resources/policyreports/womenofcolor.asp
+
   
