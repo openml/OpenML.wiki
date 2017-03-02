@@ -1,4 +1,4 @@
-OpenML is dependent on the community. If you want to help, please [email us](openmlHQ@googlegroups.com). If you feel already comfortable you can help by opening issues or make a pull request on GitHub. We also have regular workshops you can join (they are announced on openml.org).
+OpenML is dependent on the community. If you want to help, please email us (openmlHQ@googlegroups.com). If you feel already comfortable you can help by opening issues or make a pull request on GitHub. We also have regular workshops you can join (they are announced on openml.org).
 
 We are currently primarily looking for help with:
 * Frontend / UX / Design of the website 
@@ -7,4 +7,4 @@ We are currently primarily looking for help with:
 * Helping with the interfaces ([Python](https://www.openml.org/#python), [WEKA](https://www.openml.org/#WEKA), [MOA](https://www.openml.org/#plugin_moa), [RapidMiner](https://www.openml.org/#plugin_rm), [Java](https://www.openml.org/#java), [R](https://www.openml.org/#r))
 * Helping with documenting the interfaces or the API
 
-But if you have your own ideas on how you want to contribute, please [get in touch](openmlHQ@googlegroups.com)! We are very friendly :wink: 
+But if you have your own ideas on how you want to contribute, please get in touch (openmlHQ@googlegroups.com)! We are very friendly :wink: 
