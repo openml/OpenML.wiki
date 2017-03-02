@@ -15,7 +15,7 @@ Info:
 * [Job Scheduling](https://github.com/openml/OpenML/wiki/Job Scheduling)    
 * [Local Installation](https://github.com/openml/OpenML/wiki/Local Installation)  
 * [URL Mapping](https://github.com/openml/OpenML/wiki/URL Mapping)    
-* [Contact us](https://github.com/openml/OpenML/wiki/IM accounts)        
+* [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
 
 Ideas:
 * [Feature requests (old)](https://github.com/openml/OpenML/wiki/Feature requests)     
