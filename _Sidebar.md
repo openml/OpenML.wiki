@@ -12,10 +12,10 @@ Info:
 * [Data Repositories](https://github.com/openml/OpenML/wiki/Data Repositories) 
 * [Gamification](https://github.com/openml/OpenML/wiki/Gamification)    
 * [Helper functions](https://github.com/openml/OpenML/wiki/Helper functions)    
-* [Contact us](https://github.com/openml/OpenML/wiki/IM accounts)    
 * [Job Scheduling](https://github.com/openml/OpenML/wiki/Job Scheduling)    
 * [Local Installation](https://github.com/openml/OpenML/wiki/Local Installation)  
-* [URL Mapping](https://github.com/openml/OpenML/wiki/URL Mapping)        
+* [URL Mapping](https://github.com/openml/OpenML/wiki/URL Mapping)    
+* [Contact us](https://github.com/openml/OpenML/wiki/IM accounts)        
 
 Ideas:
 * [Feature requests (old)](https://github.com/openml/OpenML/wiki/Feature requests)     
