@@ -1,6 +1,7 @@
 OpenML is dependent on the community. If you want to help, please email us (openmlHQ@googlegroups.com). If you feel already comfortable you can help by opening issues or make a pull request on GitHub. We also have regular workshops you can join (they are announced on openml.org).
 
 We are currently primarily looking for help with:
+* User feedback (best via GitHub issues, but email is also fine)
 * Frontend / UX / Design of the website 
 * Backend / API 
 * Outreach / making OpenML better known
