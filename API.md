@@ -1,9 +1,13 @@
-# API docs: www.openml.org/api
+# Important resources API 
+API docs: www.openml.org/api
+
 Controller: https://github.com/openml/website/blob/master/openml_OS/controllers/Api_new.php
+
 Models: https://github.com/openml/website/tree/master/openml_OS/models/api/v1
+
 Templates: https://github.com/openml/website/tree/master/openml_OS/views/pages/api_new/v1
 
-# Golden Rules
+# Golden Rules for Development
 1. **Code Maintainability before anything else**. The code has to be understandable, and if not conflicting with that, short. Avoid code duplications as much as possible. 
 2. The API controller is the only entity giving access to the API models. Therefore, the responsibility for API access can be handled by the controller
 3. Read-Only operations are of the type GET. Operations that make changes in the database are of type POST or DELETE. Important, because this is the way the controller determines to allow users with a given set of privileges to access functions. 
