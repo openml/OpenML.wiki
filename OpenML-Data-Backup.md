@@ -1,4 +1,4 @@
-As OpenML currently consists of a vast amount of valuable data, therefore it is important to have security policies for the data in place.
+As OpenML currently consists of a vast amount of valuable data, therefore it is important to have back-up policies for the data in place.
 
 Currently, we have the following important data that requires to be back-upped:
 - The databases (stored on the SSD)
