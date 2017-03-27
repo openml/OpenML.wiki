@@ -2,7 +2,7 @@
 [Home](https://github.com/openml/OpenML/wiki/Home) 
 
 Info:
-* [API v1](https://github.com/openml/OpenML/wiki/API v1) 
+* [API v1](https://github.com/openml/OpenML/wiki/API-v1) 
 * [Client API](https://github.com/openml/OpenML/wiki/Client API)   
 * [Backend](https://github.com/openml/OpenML/wiki/Backend)  
 * [Frontend](https://github.com/openml/OpenML/wiki/Frontend)  
@@ -20,8 +20,8 @@ Info:
 * [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
 
 Ideas:
-* [Feature requests (old)](https://github.com/openml/OpenML/wiki/Feature requests)     
-* [Query Brainstorm (old)](https://github.com/openml/OpenML/wiki/Query Brainstorm)    
+* [Feature requests (old)](https://github.com/openml/OpenML/wiki/Feature-requests)     
+* [Query Brainstorm (old)](https://github.com/openml/OpenML/wiki/Query-Brainstorm)    
 * [Roadmap (old)](https://github.com/openml/OpenML/wiki/Roadmap)    
 * [Task: Outlier detection](https://github.com/openml/OpenML/wiki/Task: Outlier detection)    
 * [Task: text mining](https://github.com/openml/OpenML/wiki/Task: text mining)    
