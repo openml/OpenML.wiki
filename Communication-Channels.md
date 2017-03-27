@@ -1,9 +1,8 @@
 We have several communication channels set up for different purposes:
 
-## GitHub
-* Issues (members and users)
-* New features
-* ‘easy’ and ‘contributor needed’ labels for issues
+## [GitHub](https://github.com/openml)
+* Issues (members and users can complain)
+* Request new features
 
 Anyone with a GitHub account can write issues. We are happy if people get involved by writing issues, so don't be shy :smiley: 
 
