@@ -20,7 +20,8 @@ Info:
 
 Community:
 * [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
-* [**Communication Channels**](https://github.com/openml/OpenML/wiki/Communication-Channels)    
+* [**Communication Channels**](https://github.com/openml/OpenML/wiki/Communication-Channels)   
+* [Core team](https://github.com/openml/OpenML/wiki/Core-team) 
 
 Ideas:
 * [Feature requests (old)](https://github.com/openml/OpenML/wiki/Feature-requests)     
