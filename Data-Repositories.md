@@ -3,11 +3,11 @@ These have widely varying data formats, so we need both manual selection plus au
 
 * Machine learning dataset repositories (mostly already in OpenML)
 
-  UCI: https://archive.ics.uci.edu/ml/index.html
-  UCR (time series): http://www.cs.ucr.edu/~eamonn/time_series_data/
-  KEEL: http://sci2s.ugr.es/keel/datasets.php
-  LIBSVM: http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/
-  AutoWEKA datasets: http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
+  - UCI: https://archive.ics.uci.edu/ml/index.html
+  - UCR (time series): http://www.cs.ucr.edu/~eamonn/time_series_data/
+  - KEEL: http://sci2s.ugr.es/keel/datasets.php
+  - LIBSVM: http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/
+  - AutoWEKA datasets: http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
 
 * MLData (will merge with OpenML in Summer 2017)
 
