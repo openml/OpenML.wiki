@@ -17,6 +17,10 @@ These have widely varying data formats, so we need both manual selection plus au
 
   https://www.kaggle.com/datasets
 
+* RAMP Challenge datasets
+
+  http://www.ramp.studio/data_domains
+
 * Wolfram data repository 
 
   http://datarepository.wolframcloud.com/
