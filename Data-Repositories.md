@@ -1,41 +1,44 @@
-Already quite a few pages exist on the web where data for different ML experiments is hosted. 
-This page lists them.
-@ALL: Please extend this page when you know of other repos!
+This is a list of public dataset repositories we aim to connect to for getting more varied datasets in OpenML.
+These have widely varying data formats, so we need both manual selection plus automatic conversion or meta-data extraction to make them easily usable.
 
-* UCI
-  
-  https://archive.ics.uci.edu/ml/index.html
+* Machine learning dataset repositories (mostly already in OpenML)
+  UCI: https://archive.ics.uci.edu/ml/index.html
+  UCR (time series): http://www.cs.ucr.edu/~eamonn/time_series_data/
+  KEEL: http://sci2s.ugr.es/keel/datasets.php
+  LIBSVM: http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/
+  AutoWEKA datasets: http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
 
-* MLData
+* MLData (will merge with OpenML in Summer 2017)
 
   http://mldata.org/
+
+* Kaggle public datasets
+
+  https://www.kaggle.com/datasets
+
+* Wolfram data repository 
+
+  http://datarepository.wolframcloud.com/
+
+* Data.world
+
+  https://data.world/
+
+* Figshare (needs digging, lots of Excel files)
+
+  https://figshare.com/search?q=dataset&quick=1
+
+* KDNuggets list of data sets (meta-list, lots of stuff here):
+
+  http://www.kdnuggets.com/datasets/index.html
 
 * Benchmark Data Sets for Highly Imbalanced Binary Classification
   
   http://www.cs.gsu.edu/~zding/research/imbalance-data/x19data.txt
 
-* UCR
-  
-  http://www.cs.ucr.edu/~eamonn/time_series_data/
-
-* KEEL
-  
-  http://sci2s.ugr.es/keel/datasets.php
-
-* LIBSVM
-
-  http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/
-
-* NIPS Feature Selection Challenge Data
+* Feature Selection Challenge Datasets
 
   http://www.nipsfsc.ecs.soton.ac.uk/datasets/
-
-* AutoWeka Data
-
-  http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
-
-* More Feature Selection
-
   http://featureselection.asu.edu/datasets.php
 
 * BigML's list of 1000+ data sources
@@ -46,10 +49,11 @@ This page lists them.
 
   http://www.datasciencecentral.com/profiles/blogs/data-sources-for-cool-data-science-projects 
 
-* R packages:
+* R packages (also see https://github.com/openml/openml-r/issues/185)
  
   * http://stat.ethz.ch/R-manual/R-patched/library/datasets/html/00Index.html
   * mlbench
+  * Stata datasets: http://www.stata-press.com/data/r13/r.html
 
 * UTwente Activity recognition datasets:
 
@@ -58,12 +62,6 @@ This page lists them.
 * Quandl
 
   https://www.quandl.com
-
-* KDNuggets list of data sets:
-
-  http://www.kdnuggets.com/2015/04/awesome-public-datasets-github.html
-
-  https://github.com/caesar0301/awesome-public-datasets
 
 * Microarray data:  
 
@@ -79,4 +77,6 @@ This page lists them.
   https://nsduhweb.rti.org/respweb/homepage.cfm  
   http://orwh.od.nih.gov/resources/policyreports/womenofcolor.asp  
 
-  
+* Nature.com Scientific data repositories list
+
+  https://www.nature.com/sdata/policies/repositories
