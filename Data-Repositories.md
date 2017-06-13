@@ -9,6 +9,10 @@ These have widely varying data formats, so we need both manual selection plus au
   - LIBSVM: http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/
   - AutoWEKA datasets: http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
 
+* Deep learning datasets (mostly image data)
+  - http://deeplearning.net/datasets/
+  - https://deeplearning4j.org/opendata
+
 * MLData (will merge with OpenML in Summer 2017)
 
   http://mldata.org/
