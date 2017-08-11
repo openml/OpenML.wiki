@@ -2,7 +2,6 @@
 [Home](https://github.com/openml/OpenML/wiki/Home) 
 
 Info:
-* [API v1](https://github.com/openml/OpenML/wiki/API-v1) 
 * [Client API](https://github.com/openml/OpenML/wiki/Client-API)   
 * [Backend](https://github.com/openml/OpenML/wiki/Backend)  
 * [Frontend](https://github.com/openml/OpenML/wiki/Frontend)  
