@@ -22,10 +22,7 @@ Community:
 * [**Communication Channels**](https://github.com/openml/OpenML/wiki/Communication-Channels)   
 * [Core team](https://github.com/openml/OpenML/wiki/Core-team) 
 
-Ideas:
-* [Feature requests (old)](https://github.com/openml/OpenML/wiki/Feature-requests)     
-* [Query Brainstorm (old)](https://github.com/openml/OpenML/wiki/Query-Brainstorm)    
-* [Roadmap (old)](https://github.com/openml/OpenML/wiki/Roadmap)    
+Task proposals:  
 * [Task: Outlier detection](https://github.com/openml/OpenML/wiki/Task:-Outlier-detection)    
 * [Task: text mining](https://github.com/openml/OpenML/wiki/Task:-text-mining)    
 
