@@ -1,10 +1,4 @@
-All members of the OpenML development team have access to two repositories, i.e., website and OpenML (name will change). The website repository contains everyting related to the website, e.g., frontend, API, etc. All is written in PHP. The OpenML repository contains various extensions to OpenML, such as the Weka package, the MOA build, and the ``Webapplication''. The webapplication is a key component to the website, enabling evaluation of runs, generation of splits and other operations that rely on the Weka API.
-
-# OpenML repository
-The OpenML repository contains various extensions to OpenML. 
-
-## Webapplication
-The webapplication is written in Java, and heavily relies on various parts of the Weka API, such as the ARFF parser and Evaluation engine. It is invoked from the PHP code by means of a CLI interface. Typically, a call looks like this:
+The Java App is used for a number of OpenML components, such as the ARFF parser and Evaluation engine, which depend on the Weka API. It is invoked from the OpenML API by means of a CLI interface. Typically, a call looks like this:
 
 `java -jar webapplication.jar -config "api_key=S3CR3T_AP1_K3Y" -f evaluate_run -r 500`
 
@@ -18,7 +12,7 @@ Another example is the following:
 
 Which takes a comma separated list of run ids (no spaces) and a task id as input and outputs the test examples on the dataset on which all algorithms used in the runs produced wrong examples (in this case, weka.BayesNet_K2 and weka.SMO, respectively). An error will be displayed if there are runs not consistent with the task id in there. 
 
-### Extending the Webapplication
+## Extending the Java App
 
 The bootstrap class of the webapplication is
 
@@ -32,13 +26,10 @@ Parameters are handled using the Apache Commons CommandLineParser class, which m
 
 In order to make new functionalities available to the website, there also needs to be programmed an interface to the function, somewhere in the website. The next section details on that. 
 
-## Website
-The website repository contains everyting related to the website, e.g., frontend, API's, and interfaces to the Java webapplication. The website is build upon CodeIgniter, a PHP framework featuring the model/view/controller paradigm. 
-
-Currently, the website features two main API's. These are represented by a Controller. Controllers can be found in the folder openml_OS/controllers. Here we see:
-* api_new.php / rest_api.php, representing two versions of the REST API
+## Interfacing from the OpenML API
+By design, the REST API is not allowed to communicate with the Java App. All interfaces with the Java webapplication should go through other controllers of the PHP CodeIgniter framework., for example api_splits. Currently, the website features two main API's. These are represented by a Controller. Controllers can be found in the folder openml_OS/controllers. Here we see:
+* api_new.php, representing the REST API
 * api_splits.php, representing an API interfacing to the Java webapplication. 
 
-By design, the REST api is not allowed to communicate with the Java webapplication. All interfaces with the Java webapplication should go through other controllers, for example api_splits. 
 
 
