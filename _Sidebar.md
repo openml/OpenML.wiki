@@ -7,7 +7,7 @@ Info:
 * [Frontend](https://github.com/openml/OpenML/wiki/Frontend)  
 * [Website and Java Backend](https://github.com/openml/OpenML/wiki/Website-and-Java-Backend)
 * [XSD schema's](https://github.com/openml/OpenML/wiki/API-XSD-Schema's)
-* [User Authenticatiobn](https://github.com/openml/OpenML/wiki/API-Authentication-and-User-types)  
+* [User Authentication](https://github.com/openml/OpenML/wiki/API-Authentication-and-User-types)  
 * [Basic Components](https://github.com/openml/OpenML/wiki/Basic-Components)    
 * [Data collections](https://github.com/openml/OpenML/wiki/Data-collections)    
 * [Data Repositories](https://github.com/openml/OpenML/wiki/Data-Repositories) 
