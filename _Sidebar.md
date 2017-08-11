@@ -2,6 +2,7 @@
 [Home](https://github.com/openml/OpenML/wiki/Home) 
 
 Info:
+* [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts)  
 * [Client API Standards](https://github.com/openml/OpenML/wiki/Client-API-Standards)   
 * [User Authentication](https://github.com/openml/OpenML/wiki/API-Authentication-and-User-types)  
 * [Data collections](https://github.com/openml/OpenML/wiki/Data-collections)    
@@ -12,7 +13,6 @@ Info:
 * [Job Scheduling](https://github.com/openml/OpenML/wiki/Job-Scheduling)    
 
 Components:
-* [Basic Components](https://github.com/openml/OpenML/wiki/Basic-Components)    
 * [Local Installation](https://github.com/openml/OpenML/wiki/Local-Installation)  
 * [WebApp (PHP)](https://github.com/openml/OpenML/wiki/WebApp-(PHP))
 * [Java Backend](https://github.com/openml/OpenML/wiki/Website-and-Java-Backend)
