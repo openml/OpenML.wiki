@@ -17,15 +17,13 @@ OpenML is available as a weka extension in the package manager:
 <img src="img/openmlweka.png" alt="OpenML Weka Screenshot" class="img-rounded" style="width:800px">
 
 You can solve OpenML Tasks in the Weka Experimenter, and automatically upload your experiments to OpenML (or store them locally).
-* From the Tools menu, open the 'OpenML Experimenter'.</li>
-        <li>Enter your <a href="u#!api">API key</a> in the top field (log in first). You can also store this in a config file (see below).
-        <li>In the 'Tasks' panel, click the 'Add New' button to add new tasks. Insert the task id's as comma-separated values (e.g., '1,2,3,4,5'). Use <a href="search?type=task">search</a> to find interesting tasks and click the <i class="fa fa-list-ol"></i> icon to list the ID's. In the future this search will also be integrated in WEKA.</li>
-				<li>Add algorithms in the "Algorithm" panel.</li>
-				<li>Go to the "Run" tab, and click on the "Start" button. </li>
-				<li>The experiment will be executed and sent to OpenML.org. </li>
-				<li>The runs will now appear on OpenML.org. You can follow their progress and check for errors on your profile page under 'Runs'.</li>
-			</ol>
-			</div>
+* From the Tools menu, open the 'OpenML Experimenter'.
+* Enter your [API key](https://www.openml.org/u#!api) in the top field (log in first). You can also store this in a config file (see below).
+* In the 'Tasks' panel, click the 'Add New' button to add new tasks. Insert the task id's as comma-separated values (e.g., '1,2,3,4,5'). Use the search function on OpenML to find interesting tasks and click the ID icon to list the ID's. In the future this search will also be integrated in WEKA.
+* Add algorithms in the "Algorithm" panel.
+* Go to the "Run" tab, and click on the "Start" button.
+* The experiment will be executed and sent to OpenML.org.
+* The runs will now appear on OpenML.org. You can follow their progress and check for errors on your profile page under 'Runs'.
 
       <h2 id="weka-start-cli">Quick Start CommandLine Interface</h2>
       The Command Line interface is useful for running experiments automatically on a server, without using a GUI.
