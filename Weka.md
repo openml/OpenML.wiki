@@ -1,5 +1,3 @@
-# WEKA
-
 OpenML is integrated in the Weka (Waikato Environment for Knowledge Analysis) Experimenter and the Command Line Interface.
 
 ## Installation
@@ -25,15 +23,18 @@ You can solve OpenML Tasks in the Weka Experimenter, and automatically upload yo
 * The experiment will be executed and sent to OpenML.org.
 * The runs will now appear on OpenML.org. You can follow their progress and check for errors on your profile page under 'Runs'.
 
-      <h2 id="weka-start-cli">Quick Start CommandLine Interface</h2>
-      The Command Line interface is useful for running experiments automatically on a server, without using a GUI.
-      <ol>
-        <li>Create a config file called <code>openml.conf</code> in a new directory called <code>.openml</code> in your home dir. It should contain the following line:
-	          <pre>api_key = YOUR_KEY</pre>
-        </li>
-        <li>Execute the following command: <pre>java -cp weka.jar openml.experiment.TaskBasedExperiment -T &lt;task_id&gt; -C &lt;classifier_classpath&gt; -- &lt;parameter_settings&gt;</pre></li>
-        <li>For example, the following command will run Weka's J48 algorithm on Task 1: <pre>java -cp OpenWeka.beta.jar openml.experiment.TaskBasedExperiment -T 1 -C weka.classifiers.trees.J48</pre> </li>
-        <li>The following suffix will set some parameters of this classifier: <pre>-- -C 0.25 -M 2</pre></li>
-      </ol>
+## Quick Start (CommandLine Interface)
+The Command Line interface is useful for running experiments automatically on a server, without using a GUI.
 
-		  Please report any bugs that you may encounter to <a href="mailto:j.n.van.rijn@liacs.leidenuniv.nl">j.n.van.rijn@liacs.leidenuniv.nl</a>.
+* Create a config file called <code>openml.conf</code> in a new directory called <code>.openml</code> in your home dir. It should contain the following line:
+> api_key = YOUR_KEY
+* Execute the following command: 
+> java -cp weka.jar openml.experiment.TaskBasedExperiment -T <task_id> -C <classifier_classpath> -- <parameter_settings>
+* For example, the following command will run Weka's J48 algorithm on Task 1: 
+> java -cp OpenWeka.beta.jar openml.experiment.TaskBasedExperiment -T 1 -C weka.classifiers.trees.J48
+* The following suffix will set some parameters of this classifier:
+> -- -C 0.25 -M 2
+
+## Issues
+Please report any bugs that you may encounter in the issue tracker: https://github.com/openml/openml-weka
+Or email to j.n.van.rijn@liacs.leidenuniv.nl
