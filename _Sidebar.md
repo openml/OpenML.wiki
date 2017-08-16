@@ -7,7 +7,6 @@ User info:
 * [MOA quickstart](https://github.com/openml/OpenML/wiki/MOA)  
 * [Java API](https://github.com/openml/OpenML/wiki/Java-API)  
 * [.Net API](https://github.com/openml/OpenML/wiki/.Net-API)  
-* [Gamification](https://github.com/openml/OpenML/wiki/Gamification)    
 
 Community:
 * [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
@@ -28,9 +27,11 @@ Components:
 * [WebApp (PHP)](https://github.com/openml/OpenML/wiki/WebApp-(PHP))
 * [Java Backend](https://github.com/openml/OpenML/wiki/Website-and-Java-Backend)
 
-Task proposals:  
+Proposals:  
 * [Task: Outlier detection](https://github.com/openml/OpenML/wiki/Task:-Outlier-detection)    
-* [Task: text mining](https://github.com/openml/OpenML/wiki/Task:-text-mining)    
+* [Task: text mining](https://github.com/openml/OpenML/wiki/Task:-text-mining)  
+* [Feature: Gamification](https://github.com/openml/OpenML/wiki/Gamification)    
+  
 
 
 
