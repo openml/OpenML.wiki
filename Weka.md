@@ -12,7 +12,7 @@ OpenML is available as a weka extension in the package manager:
 * From the Tools menu, open the 'OpenML Experimenter'.
 
 ## Quick Start (Graphical Interface)
-<img src="img/openmlweka.png" alt="OpenML Weka Screenshot" class="img-rounded" style="width:800px">
+![OpenML Experimenter](https://github.com/openml/website/blob/master/img/openmlweka.png)
 
 You can solve OpenML Tasks in the Weka Experimenter, and automatically upload your experiments to OpenML (or store them locally).
 * From the Tools menu, open the 'OpenML Experimenter'.
