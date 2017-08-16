@@ -6,6 +6,7 @@ User info:
 * [Weka quickstart](https://github.com/openml/OpenML/wiki/Weka)  
 * [MOA quickstart](https://github.com/openml/OpenML/wiki/MOA)  
 * [Java API](https://github.com/openml/OpenML/wiki/Java-API)  
+* [.Net API](https://github.com/openml/OpenML/wiki/.Net-API)  
 * [Gamification](https://github.com/openml/OpenML/wiki/Gamification)    
 
 Community:
