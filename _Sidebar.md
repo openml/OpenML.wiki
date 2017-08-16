@@ -1,26 +1,30 @@
   
 [Home](https://github.com/openml/OpenML/wiki/Home) 
 
-Info:
+User info:
 * [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts)  
+* [Weka quickstart](https://github.com/openml/OpenML/wiki/Weka)  
+* [MOA quickstart](https://github.com/openml/OpenML/wiki/MOA)  
+* [Gamification](https://github.com/openml/OpenML/wiki/Gamification)    
+
+Community:
+* [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
+* [**Communication Channels**](https://github.com/openml/OpenML/wiki/Communication-Channels)   
+* [Core team](https://github.com/openml/OpenML/wiki/Core-team) 
+
+Developer info:
 * [Client API Standards](https://github.com/openml/OpenML/wiki/Client-API-Standards)   
 * [User Authentication](https://github.com/openml/OpenML/wiki/API-Authentication-and-User-types)  
 * [Data collections](https://github.com/openml/OpenML/wiki/Data-collections)    
 * [Data Repositories](https://github.com/openml/OpenML/wiki/Data-Repositories) 
 * [Helper functions](https://github.com/openml/OpenML/wiki/Helper-functions)    
 * [URL Mapping](https://github.com/openml/OpenML/wiki/URL-Mapping)    
-* [Gamification](https://github.com/openml/OpenML/wiki/Gamification)    
 * [Job Scheduling](https://github.com/openml/OpenML/wiki/Job-Scheduling)    
 
 Components:
 * [Local Installation](https://github.com/openml/OpenML/wiki/Local-Installation)  
 * [WebApp (PHP)](https://github.com/openml/OpenML/wiki/WebApp-(PHP))
 * [Java Backend](https://github.com/openml/OpenML/wiki/Website-and-Java-Backend)
-
-Community:
-* [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
-* [**Communication Channels**](https://github.com/openml/OpenML/wiki/Communication-Channels)   
-* [Core team](https://github.com/openml/OpenML/wiki/Core-team) 
 
 Task proposals:  
 * [Task: Outlier detection](https://github.com/openml/OpenML/wiki/Task:-Outlier-detection)    
