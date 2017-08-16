@@ -5,6 +5,7 @@ User info:
 * [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts)  
 * [Weka quickstart](https://github.com/openml/OpenML/wiki/Weka)  
 * [MOA quickstart](https://github.com/openml/OpenML/wiki/MOA)  
+* [Java API](https://github.com/openml/OpenML/wiki/Java-API)  
 * [Gamification](https://github.com/openml/OpenML/wiki/Gamification)    
 
 Community:
