@@ -7,6 +7,7 @@ User info:
 * [MOA quickstart](https://github.com/openml/OpenML/wiki/MOA)  
 * [Java API](https://github.com/openml/OpenML/wiki/Java-API)  
 * [.Net API](https://github.com/openml/OpenML/wiki/.Net-API)  
+* [Data Formats](https://github.com/openml/OpenML/wiki/Data-Formats)  
 
 Community:
 * [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
