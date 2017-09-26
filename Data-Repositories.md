@@ -12,10 +12,15 @@ These have widely varying data formats, so we need both manual selection plus au
 * Deep learning datasets (mostly image data)
   - http://deeplearning.net/datasets/
   - https://deeplearning4j.org/opendata
+  - http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html
 
-* MLData (will merge with OpenML in Summer 2017)
+* MLData (will merge with OpenML in 2017)
 
   http://mldata.org/
+
+* AutoWEKA datasets:
+
+  http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
 
 * Kaggle public datasets
 
