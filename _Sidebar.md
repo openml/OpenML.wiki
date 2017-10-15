@@ -26,7 +26,7 @@ Developer info:
 Components:
 * [Local Installation](https://github.com/openml/OpenML/wiki/Local-Installation)  
 * [WebApp (PHP)](https://github.com/openml/OpenML/wiki/WebApp-(PHP))
-* [Java Backend](https://github.com/openml/OpenML/wiki/Website-and-Java-Backend)
+* [Java Backend](https://github.com/openml/OpenML/wiki/Java-App)
 
 Proposals:  
 * [Task: Outlier detection](https://github.com/openml/OpenML/wiki/Task:-Outlier-detection)    
