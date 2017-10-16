@@ -4,15 +4,21 @@ These have widely varying data formats, so we need both manual selection plus au
 * Machine learning dataset repositories (mostly already in OpenML)
 
   - UCI: https://archive.ics.uci.edu/ml/index.html
-  - UCR (time series): http://www.cs.ucr.edu/~eamonn/time_series_data/
   - KEEL: http://sci2s.ugr.es/keel/datasets.php
   - LIBSVM: http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/
   - AutoWEKA datasets: http://www.cs.ubc.ca/labs/beta/Projects/autoweka/datasets/
+
+* Time series data:
+  - UCR: http://timeseriesclassification.com/
+  - Older version: http://www.cs.ucr.edu/~eamonn/time_series_data/
 
 * Deep learning datasets (mostly image data)
   - http://deeplearning.net/datasets/
   - https://deeplearning4j.org/opendata
   - http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html
+
+* Extreme classification:
+  - http://manikvarma.org/downloads/XC/XMLRepository.html
 
 * MLData (will merge with OpenML in 2017)
 
