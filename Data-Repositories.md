@@ -1,6 +1,10 @@
 This is a list of public dataset repositories we aim to connect to for getting more varied datasets in OpenML.
 These have widely varying data formats, so we need both manual selection plus automatic conversion or meta-data extraction to make them easily usable.
 
+* A collection of sources made by different users
+
+  - https://github.com/caesar0301/awesome-public-datasets
+
 * Machine learning dataset repositories (mostly already in OpenML)
 
   - UCI: https://archive.ics.uci.edu/ml/index.html
