@@ -26,16 +26,25 @@ There is currently separate documentation for serving files:
 ### Python API
 Uses Sfinx (http://www.sphinx-doc.org/en/stable/)
 - Language: reStructuredText
-- Source: https://github.com/openml/openml-python/tree/master/doc
+- Source: https://github.com/openml/openml-python/tree/master/doc + Docstrings in Python code
 - Result: https://openml.github.io/openml-python
 - Deployment: CircleCI job that runs automatically when code is updated
 
 ### R API
-Uses Sfinx (http://www.sphinx-doc.org/en/stable/)
-- Language: reStructuredText
-- Source: https://github.com/openml/openml-python/tree/master/doc
-- Result: https://openml.github.io/openml-python
-- Deployment: CircleCI job that runs automatically when code is updated
+User docs: Uses Vignettes (knitr) 
+- Language: Rmarkdown
+- Source: https://github.com/openml/openml-r/tree/master/vignettes
+- Result: https://openml.github.io/openml-r/vignettes/OpenML.html
+- Deployment: Travis job that (should) run automatically when code is updated
+
+API docs: Uses Roxygen
+- Language: Rd files
+- Source: Docstrings in R code
+- Result: Rd files, viewed as help files in the R shell https://github.com/openml/openml-r/tree/master/man
+- Deployment: Manually pushed
+
+### Java API
+Javadocs: https://www.openml.org/docs/
 
 ### WEKA, MOA, RapidMiner integrations
 Wiki: https://github.com/openml/OpenML/wiki
