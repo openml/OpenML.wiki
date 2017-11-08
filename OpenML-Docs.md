@@ -44,10 +44,11 @@ API docs: Uses Roxygen
 - Deployment: Manually pushed
 
 ### Java API
-Javadocs: https://www.openml.org/docs/
+Wiki: https://github.com/openml/OpenML/wiki/Java-API
+Javadocs: https://www.openml.org/docs/  
 
 ### WEKA, MOA, RapidMiner integrations
-Wiki: https://github.com/openml/OpenML/wiki
+Wiki: https://github.com/openml/OpenML/wiki  
 E.g. JAVA: https://github.com/openml/OpenML/wiki/Weka
 
 
