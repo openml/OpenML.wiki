@@ -2,7 +2,8 @@
 [Home](https://github.com/openml/OpenML/wiki/Home) 
 
 User info:
-* [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts)  
+* [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts) 
+* [Documentation overview](https://github.com/openml/OpenML/wiki/OpenML-Docs) 
 * [Weka quickstart](https://github.com/openml/OpenML/wiki/Weka)  
 * [MOA quickstart](https://github.com/openml/OpenML/wiki/MOA)  
 * [Java API](https://github.com/openml/OpenML/wiki/Java-API)  
