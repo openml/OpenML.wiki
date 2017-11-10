@@ -24,7 +24,7 @@ There is currently separate documentation for serving files:
 - Result: https://www.openml.org/api_data_docs
 
 ### Python API
-Uses Sfinx (http://www.sphinx-doc.org/en/stable/)
+Uses Sphinx (http://www.sphinx-doc.org/en/stable/)
 - Language: reStructuredText
 - Source: https://github.com/openml/openml-python/tree/master/doc + Docstrings in Python code
 - Result: https://openml.github.io/openml-python
