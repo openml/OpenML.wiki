@@ -1,3 +1,7 @@
+### Docker installation
+The easiest way to set up a local version is to use the docker container provided here:
+https://github.com/nodechef/openML_docker_server
+
 ### Requirements
 You'll need to have the following software running:
 * Apache Webserver, (with the rewrite module enabled. Is installed by default,
