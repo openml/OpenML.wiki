@@ -16,7 +16,7 @@ Next, OpenML runs on two databases, a public database with all experiment inform
 Obviously, the private database does not include any actual user account info.
 
 ### Backend
-The source code is available in the 'website' repository: https://github.com/openml/website
+The source code is available in the 'OpenML' repository: https://github.com/openml/OpenML
 
 OpenML is written in PHP, and can be 'installed' by copying all files in the 'www' or 'public_html' directory of Apache. 
 
