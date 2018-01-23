@@ -4,6 +4,7 @@ These have widely varying data formats, so we need both manual selection plus au
 * A collection of sources made by different users
 
   - https://github.com/caesar0301/awesome-public-datasets
+  - https://dreamtolearn.com/ryan/1001_datasets
 
 * Machine learning dataset repositories (mostly already in OpenML)
 
