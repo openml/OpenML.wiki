@@ -24,6 +24,7 @@ These have widely varying data formats, so we need both manual selection plus au
   - http://deeplearning.net/datasets/
   - https://deeplearning4j.org/opendata
   - http://rodrigob.github.io/are_we_there_yet/build/classification_datasets_results.html
+  - https://www.kaggle.com/crawford/emnist
 
 * Extreme classification:
   - http://manikvarma.org/downloads/XC/XMLRepository.html
