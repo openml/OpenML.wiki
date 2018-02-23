@@ -17,6 +17,9 @@ These have widely varying data formats, so we need both manual selection plus au
   - UCR: http://timeseriesclassification.com/
   - Older version: http://www.cs.ucr.edu/~eamonn/time_series_data/
 
+* Causality related datasets:
+  - http://www.causality.inf.ethz.ch/repository.php
+
 * Deep learning datasets (mostly image data)
   - http://deeplearning.net/datasets/
   - https://deeplearning4j.org/opendata
