@@ -28,7 +28,7 @@ These have widely varying data formats, so we need both manual selection plus au
 * Extreme classification:
   - http://manikvarma.org/downloads/XC/XMLRepository.html
 
-* MLData (will merge with OpenML in 2017)
+* MLData (will merge with OpenML in 2018)
 
   http://mldata.org/
 
