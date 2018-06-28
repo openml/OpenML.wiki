@@ -25,6 +25,7 @@ The database consists of the following fields:
 * flow id (assigned by the openml server)
 * flow name and external version. The main information that determines equality between algorithms. The combination is a unique key; any algorithm that mapped to a given flow name and external version combination are considered equal.  
 * automated uploaded meta-data (uploader, upload date, version, assigned by the openml-server)
+* custom name field, for human readable name (currently not used)
 * free-format meta-data, such as dependencies, installation notes, description, etc. 
 * attached source file and binary file
 * parameters
@@ -39,5 +40,8 @@ There are currently several different ways to ensure the perfect mapping between
 * No uniform standard across workbenches
 * It is often hard and unnatural to break down a flow into a hierarchy of subflows
 * The current representation does not allow for component identifiers within a flow. This means that if the flow contains the same component twice (e.g., an imputer for categorical features and an imputer for numerical features) these can not be refered unambiguously. 
+* Space and size restrictions on the name field (which is unacceptable for a field that ensures serialization)
+* (Not really a flaw, but this design is quite biased on the structure of Weka, whereas it is harder to adapt this to Scikit-learn, mlR or RapidMiner)
 
 ## Proposed Standard (OpenML 2.0)
+* 
