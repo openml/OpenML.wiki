@@ -21,4 +21,23 @@ We aim to create a perfect mapping between the actual instantiation of the class
 
 ## Current situation
 
-The database consists of the following fields. 
+The database consists of the following fields: 
+* flow id (assigned by the openml server)
+* flow name and external version. The main information that determines equality between algorithms. The combination is a unique key; any algorithm that mapped to a given flow name and external version combination are considered equal.  
+* automated uploaded meta-data (uploader, upload date, version, assigned by the openml-server)
+* free-format meta-data, such as dependencies, installation notes, description, etc. 
+* attached source file and binary file
+* parameters
+* subflows (recursive definition of flow)
+
+There are currently several different ways to ensure the perfect mapping between client-side algorithms and openml flows:
+* each (combination of) algorithms is represented in a canonical name. For example, a pipeline that consists of an imputation component and a bagging classifier that contains a tree as base-classifier can be represented as Pipeline(Imputation, Bagging(DecisionTree)). The Weka and Scikit-learn packages use this representation schema.
+* utilizing a hash of the code. An algorithm gets assigned a (not necessarily unique) name and the code is (MD5) hashed and used as external version. This way, name-clashes on the flow name field are resolved. Additionally, the name will not be enough to re-instantiate the classifier, so a source or binary file will be attached. RapidMiner and mlR use this representation schema. 
+* The MOA client uses a canonical name for flows which is a unique representation of a given algorithm (like weka and scikit-learn). However, it currently lacks the functionality to re-instantiate the flows.
+
+### Flaws
+* No uniform standard across workbenches
+* It is often hard and unnatural to break down a flow into a hierarchy of subflows
+* The current representation does not allow for component identifiers within a flow. This means that if the flow contains the same component twice (e.g., an imputer for categorical features and an imputer for numerical features) these can not be refered unambiguously. 
+
+## Proposed Standard (OpenML 2.0)
