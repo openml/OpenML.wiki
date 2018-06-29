@@ -44,4 +44,24 @@ There are currently several different ways to ensure the perfect mapping between
 * (Not really a flaw, but this design is quite biased on the structure of Weka, whereas it is harder to adapt this to Scikit-learn, mlR or RapidMiner)
 
 ## Proposed Standard (OpenML 2.0)
-* 
+The following fields will be of key importance in the new version:
+* serialization: Currently the name of the flow. This will no longer be used as the name, but rather as information required to re-instantiate the flow. Format specified below. 
+* external_version: Same as currently. specifies the version number of the workbench package.
+* The custom name field will be used as a human readable name on the webserver
+* A more defined way to specify which package was used and which packages are required to run the flow. 
+
+The following fields will be removed:
+* (openml) version: useless
+* binary file / source file: Barely used in practise (mlr/rapidminer utilize this field, but the information that is stored here should move to the serialization field)
+* subflows: although this is a rather nice feature, we haven't utilized this in our research, it is hard to comply to this standard and it makes it hard to build consistent packages. 
+
+### serialization format
+The naming schema that Weka and Scikit-learn use to represent their algorithms on line (e.g., `Pipeline(Preprocessing1, Preprocessing2, MetaClassifier(BaseClassifier))`) is a successful example of using this serialization (although we can also use the graph format of Darpa, TODO: source for description). One such schema will be selected, and ideally all workbenches that can comply to this will do so. Keras, RapidMiner and other workbench packages that do not easily fall into such schema can use their internal schema, although it will be hard to compare flows across packages. 
+
+### Open Questions
+* It seems that the scikit-learn interface can be adapted rather easily to comply with this standard. An important open question is how this is the case for weka, mlr, moa and rapidminer. 
+* Weka: how to handle parameters of subflows?
+
+### Other functionalities that would be great (further future):
+* connect-ability with Docker. This would allow a uniform interface to rerun the models on the server
+* a way to check whether uploaded models comply to server standards
