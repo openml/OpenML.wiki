@@ -18,6 +18,7 @@ Community:
 Developer info:
 * [Client API Standards](https://github.com/openml/OpenML/wiki/Client-API-Standards)
 * [Flow serialization](https://github.com/openml/OpenML/wiki/Flow-Serialization)
+* [Run Upload](https://github.com/openml/OpenML/wiki/Run-Uploading)
 * [User Authentication](https://github.com/openml/OpenML/wiki/API-Authentication-and-User-types)  
 * [Data collections](https://github.com/openml/OpenML/wiki/Data-collections)    
 * [Data Repositories](https://github.com/openml/OpenML/wiki/Data-Repositories) 
