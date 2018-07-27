@@ -61,7 +61,8 @@ The naming schema that Weka and Scikit-learn use to represent their algorithms o
 #### D3M serialization format:
 * The pipeline is described as a JSON string. It has a list of all 'inputs' (datasets), 'components' (algorithms), and 'steps' (structure).
 * Components: Every component of the flow has a name and an ID (hash). The ID can be something internal, not an OpenML ID. This should allow the library to look up the right components.
-* Steps: Basically a structured list of all the inputs of all the components. Each step also has an ID, since the same component could be used multiple times (in multiple steps). The pipeline can be a DAG, so components can have multiple inputs. Every library can decide how to name the inputs, below I'm just using input1, input2,... For convenience, the steps are ordered by a topological sort (so a step is always in front of every other step that depends on its input).
+* Steps: Basically a list of all the steps that need to be done to execute the pipeline, but at the same time it also shows the structure of the pipeline. Each step also has it own ID, since the same component could be used multiple times (in multiple steps). 
+* The pipeline can be a DAG, so components can have multiple inputs. Every library can decide how to name the inputs, below I'm just using input1, input2,... For convenience, the steps are ordered by a topological sort (so a step is always in front of every other step that depends on its input).
 * Inputs are part of the serialization. This is needed when you have more than 1 input dataset.
 
 Consider a simple pipeline:
