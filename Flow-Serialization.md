@@ -86,7 +86,7 @@ Then the JSON serialization looks something like this:
 ```
 
 It also supports very complex pipelines. Imagine this pipeline which includes a pretrained component (e.g. a pretrained kernel) and builds a stacking ensemble afterwards.
-![pipeline](https://drive.google.com/file/d/1t-cdKrP2Bo0DEguBW5HGlmhP98y9VOUt/view?usp=sharing)
+![pipeline](https://drive.google.com/file/d/1t-cdKrP2Bo0DEguBW5HGlmhP98y9VOUt/view)
 
 Then the structure would be described like this:
 ```
