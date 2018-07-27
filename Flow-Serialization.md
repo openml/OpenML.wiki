@@ -99,6 +99,16 @@ steps: [
 ]
 ```
 
+Note that this representation separates algorithms from pipelines, which looks cleaner:
+- Algorithms can optionally be linked to code (e.g. a github link), have versioning, dependencies,... They also have hyperparameters and their descriptions, default settings,...
+- Pipelines are much simpler things that are fully described by a list of components and their structure.
+
+Changes:  
+- For clients, it would be a change in the way the flows are serialized and deserialized.  
+- For the OpenML API, it would mean quite a few changes in how we store and list flows. Also, we'd have to think about whether we want to upload algorithms and pipelines separately, regardless of how we store them internally.  
+- For the frontend, it allows easier search (e.g. search for algorithms and flows separately), and it allows a much cleaner rendering of flows. Currently, this is super-messy, and I have to write different code to render flows from different libraries, which is a major headache. A common representation would be super useful for that. The same is true for anyone who wants to analyze OpenML pipelines.  
+
+
 ### Open Questions
 * It seems that the scikit-learn interface can be adapted rather easily to comply with this standard. An important open question is how this is the case for weka, mlr, moa and rapidminer. 
 * Weka: how to handle parameters of subflows?
