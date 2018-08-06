@@ -1,21 +1,8 @@
   
 [Home](https://github.com/openml/OpenML/wiki/Home) 
 
-User info:
-* [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts) 
-* [Documentation overview](https://github.com/openml/OpenML/wiki/OpenML-Docs) 
-* [Weka quickstart](https://github.com/openml/OpenML/wiki/Weka)  
-* [MOA quickstart](https://github.com/openml/OpenML/wiki/MOA)  
-* [Java API](https://github.com/openml/OpenML/wiki/Java-API)  
-* [.Net API](https://github.com/openml/OpenML/wiki/.Net-API)  
-* [Data Formats](https://github.com/openml/OpenML/wiki/Data-Formats)  
-
-Community:
-* [**How to contribute**](https://github.com/openml/OpenML/wiki/How-to-contribute)        
-* [**Communication Channels**](https://github.com/openml/OpenML/wiki/Communication-Channels)   
-* [Core team](https://github.com/openml/OpenML/wiki/Core-team) 
-
 Developer info:
+* [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts) 
 * [Client API Standards](https://github.com/openml/OpenML/wiki/Client-API-Standards)
 * [Flow serialization](https://github.com/openml/OpenML/wiki/Flow-Serialization)
 * [Run Upload](https://github.com/openml/OpenML/wiki/Run-Uploading)
