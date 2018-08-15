@@ -14,11 +14,6 @@ Developer info:
 * [URL Mapping](https://github.com/openml/OpenML/wiki/URL-Mapping)    
 * [Job Scheduling](https://github.com/openml/OpenML/wiki/Job-Scheduling)    
 
-Components:
-* [Local Installation](https://github.com/openml/OpenML/wiki/Local-Installation)  
-* [WebApp (PHP)](https://github.com/openml/OpenML/wiki/WebApp-(PHP))
-* [Java Backend](https://github.com/openml/OpenML/wiki/Java-App)
-
 Proposals:  
 * [Task: Outlier detection](https://github.com/openml/OpenML/wiki/Task:-Outlier-detection)    
 * [Task: text mining](https://github.com/openml/OpenML/wiki/Task:-text-mining)  
