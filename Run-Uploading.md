@@ -22,7 +22,7 @@ The Run Description is an XML file, following this [XSD Schema](https://github.c
 Information to be added
 
 ### Output Data
-This field allows to add client side outputs to the run (apart from the predictions). For example, workbenches like Weka and scikit-learn can add their calculated Accuracy measure to the upload, to be verified by the server. Also runtime measurements can be added here. These follow the complex type `evaluation`
+This field allows to add client side outputs to the run (apart from the predictions). For example, workbenches like Weka and scikit-learn can add their calculated Accuracy measure to the upload, to be verified by the server. Also runtime measurements can be added here. These follow the complex type `evaluation`. See [Evaluation Measures](https://github.com/openml/OpenML/wiki/Evaluation-Measures) for a list of supported evaluation measures. 
 
 The evaluation has the following important fields:
 * name; A reference to the math_function that was used
