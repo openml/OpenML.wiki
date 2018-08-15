@@ -14,9 +14,6 @@ Proposals:
 Other:
 * [Basic Concepts](https://github.com/openml/OpenML/wiki/Basic-Concepts)
 
-Old:
-* [Job Scheduling](https://github.com/openml/OpenML/wiki/Job-Scheduling)    
-
 
 
 
