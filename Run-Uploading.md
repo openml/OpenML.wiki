@@ -41,3 +41,12 @@ Note that it is important to set the correct attributes. The following combinati
 * repeat / fold; the evaluation measure calculated in this given repeat / fold
 * repeat / fold / sample; learning curve related, might be deprecated soon
 * interval_start / interval_end; data stream related, might be deprecated soon
+
+## Trace
+When doing hyperparameter optimization, an additional arff file with the trace can be uploaded. This contains the following fields:
+* repeat: cross-validation repeat
+* fold: cross-validation fold
+* iteration: the index order within this repeat/fold combination
+* evaluation (float): the evaluation score that was attached based on the validation set
+* selected {True, False}: Whether in this repeat/run combination this was the selected hyperparameter configuration (exactly one should be tagged with True)
+* Per optimized parameter a column that has the name of the parameter and the prefix "parameter_"
