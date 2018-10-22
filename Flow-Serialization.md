@@ -117,3 +117,6 @@ Changes:
 ### Other functionalities that would be great (further future):
 * connect-ability with Docker. This would allow a uniform interface to rerun the models on the server
 * a way to check whether uploaded models comply to server standards
+
+@amueller says:
+In sklearn there is no concept of hyper-parameter and separating flow from hyper-parameter setting is not semantically meaningful. Also, sklearn doesn't allow arbitrary DAGs, and even though it allows creating complex graphs, these are implicit in the objects and there is currently no explicit representation of the graph.
